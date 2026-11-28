@@ -1,166 +1,147 @@
 # Praxis Recon Daily Literature Scan
 
-Generated: 2026-11-27 19:42 UTC
+Generated: 2026-11-28 18:33 UTC
 Lookback window: 2 day(s)
 Minimum score: 2
-New flagged works: 8
+New flagged works: 7
 
 ## Flagged Works
 
 | Rank | Score | Topic | Published | Title | Venue | Link |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 1 | 10 | Agentic package hallucination and tool-boundary gates | 2026-11-25 | A Grounded Multi Agent Framework for Human in the Loop Autonomous Cloud Deployment on AWS | Research Square | [source](https://doi.org/10.21203/rs.3.rs-11314255/v1) |
-| 2 | 9 | Cyber threat intelligence evidence routing | 2026-11-26 | Measuring hallucination in large language models for cyber threat intelligence: An exploratory study | Computers & Electrical Engineering | [source](https://doi.org/10.1016/j.compeleceng.2026.111699) |
-| 3 | 9 | Cyber threat intelligence evidence routing | 2026-11-26 | The Architecture of Trust: Mapping GRC AI Agents, Verified Auditors, and the Governance Gap in Enterprise AI Ecosystems | Journal of Data Processing | [source](https://doi.org/10.6025/jdp/2026/16/4/231-267) |
-| 4 | 8 | Adaptive evaluation of deterministic agent defenses | 2026-11-25 | Towards Trustworthy and Governable Multi-Agent Systems: Detection and Mitigation of Prompt Injection and Tool-Call Hijacking in Enterprise DevOps Pipelines | Research Square | [source](https://doi.org/10.21203/rs.3.rs-11723623/v1) |
-| 5 | 7 | Agentic package hallucination and tool-boundary gates | 2026-11-25 | Just Pin It: Can Coding Agents Be Trusted to Choose Dependency Versions? | Research Square | [source](https://doi.org/10.21203/rs.3.rs-10549928/v1) |
-| 6 | 7 | Provenance-aware tool-boundary monitoring | 2026-11-25 | A Discussion of Human–AI Communities and the Conditions of Post-Labor Participation | Knowledge Commons Works (Michigan State University) | [source](https://doi.org/10.17613/4eh7b-9xz26) |
-| 7 | 5 | Adaptive evaluation of deterministic agent defenses | 2026-11-25 | A Comprehensive Review of AI-Driven Mobile Application Security: Trends, Taxonomy, and Future Horizons | Unknown venue | [source](https://doi.org/10.66977/xsci.2611.004f) |
-| 8 | 4 | Provenance-aware tool-boundary monitoring | 2026-11-25 | Explainable Artificial Intelligence in Business Analytics: Building Transparency and Trust in Data-Driven Decision-Making | Unknown venue | [source](https://doi.org/10.33774/coe-2026-kczfh) |
+| 1 | 24 | Adaptive evaluation of deterministic agent defenses | 2026-11-26 | Indirect Prompt Injection in Tool-Using AI Agents: Risk-Aware Action Gating | Iconic Research and Engineering Journals | [source](https://doi.org/10.64388/ire1725672) |
+| 2 | 15 | Adaptive evaluation of deterministic agent defenses | 2026-11-26 | A Comprehensive Survey of Neuro-Symbolic AI for Blockchain Security: Taxonomy, Critical Analysis and Open Challenges | International Journal of Innovative Science and Research Technology (IJISRT) | [source](https://doi.org/10.38124/ijisrt/26nov1021) |
+| 3 | 15 | Refusal geometry and recurrent-depth interpretability | 2026-11-26 | From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026) | Unknown venue | [source](https://doi.org/10.66977/xsci.2611.004s) |
+| 4 | 8 | Agentic package hallucination and tool-boundary gates | 2026-11-26 | Video moment retrieval in long videos: retrieval front-ends, fine-grained grounding, and calibrated output decisions | Vicinagearth. | [source](https://doi.org/10.1007/s44336-026-00043-2) |
+| 5 | 6 | Adaptive evaluation of deterministic agent defenses | 2026-11-27 | End-to-End Evaluation of AI, Agentic AI, and Autonomous Cybersecurity Systems | Athens Journal of Sciences | [source](https://doi.org/10.30958/ajs.13-4-3) |
+| 6 | 2 | Agentic package hallucination and tool-boundary gates | 2026-11-27 | Building a research-software catalog with a coding agent: from hackathon prototype to public deployment | Science and Technology of Advanced Materials Methods | [source](https://doi.org/10.1080/27660400.2026.2764418) |
+| 7 | 2 | Cyber threat intelligence evidence routing | 2026-11-26 | Extracting Cybersecurity Knowledge from Educational Visuals: An OCRBased Concept Analysis and Semantic Knowledge-Graph Approach | Journal of Information Security Research | [source](https://doi.org/10.6025/jisr/2026/17/4/191-205) |
 
 ## Triage Notes
 
-### 1. A Grounded Multi Agent Framework for Human in the Loop Autonomous Cloud Deployment on AWS
-
-- Topic: Agentic package hallucination and tool-boundary gates
-- Authors: Choudhry Shehryar¹, Jazib Umer¹, Ihtisham Ali²
-- Published: 2026-11-25
-- Venue/type: Research Square / preprint
-- DOI: https://doi.org/10.21203/rs.3.rs-11314255/v1
-- URL: https://doi.org/10.21203/rs.3.rs-11314255/v1
-- Opportunity score: 10
-- Matched tags: agent, benchmark, evaluation, hallucination
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Deploying web applications to cloud infrastructure remains a high-friction process requiring complex coordination across container packaging, network topology, identity policies, and cost trade-offs. This paper presents Deplexify, a grounded multi agent framework for human in the loop autonomous cloud deployment on Amazone Web Services (AWS). Deplexify pairs deterministic static analysis integrating software bill-of-materials extraction (Syft) and secrete detection (Gitleaks) with a judgment layer powered by LLMs via AWS Bedrock. The system executes a six-stage pipeline that conducts multi-pattern cost estimation across Lambda, Fargate, EC2, and EKS, generate refracted code alongside deterministic Terraform templates via pull requests, and embeds human approval gates at high-risk decision boundaries. We present formal models for readiness scoring, cost trade-offs, hallucination bounds, and approval-gate economics. Benchmarks demonstrate a median code analysis of time 47 seconds, API read latency of 38ms, and a 92.3% success rate (12/13) in blocking adversarial probes at review time. Comparative evaluations against seven commercial platforms (including Vercel, Heroku, AWS app Runner, and Pulumi AI) and seven published IaC baselines show superior feature coverage and deployment transparency. We conclude that grounding language models in deterministic scanner outputs and constrain
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 2. Measuring hallucination in large language models for cyber threat intelligence: An exploratory study
-
-- Topic: Cyber threat intelligence evidence routing
-- Authors: Seungho Song, Donggyu Lee, Jaehan Kim, Jiyoung Choi, et al.
-- Published: 2026-11-26
-- Venue/type: Computers & Electrical Engineering / article
-- DOI: https://doi.org/10.1016/j.compeleceng.2026.111699
-- URL: https://doi.org/10.1016/j.compeleceng.2026.111699
-- Opportunity score: 9
-- Matched tags: cyber threat intelligence, hallucination
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> No abstract text returned by metadata API.
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 3. The Architecture of Trust: Mapping GRC AI Agents, Verified Auditors, and the Governance Gap in Enterprise AI Ecosystems
-
-- Topic: Cyber threat intelligence evidence routing
-- Authors: Hathairat Ketmaneechairat
-- Published: 2026-11-26
-- Venue/type: Journal of Data Processing / article
-- DOI: https://doi.org/10.6025/jdp/2026/16/4/231-267
-- URL: https://doi.org/10.6025/jdp/2026/16/4/231-267
-- Opportunity score: 9
-- Matched tags: agent, alignment, security, verification
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Artificial intelligence (AI) is transforming business to business (B2B) industrial marketing, procurement, and governance, shifting operations from static analytics to autonomous, agentic workflows.However, because AI functions as an actor that rearranges inter organizational interfaces, its rapid deployment introduces significant relational and governance risks.This study investigates the tension between agentic AI capabilities and the "accountability assets" required for enterprise trust by mapping the dual ecosystems of Governance, Risk, and Compliance (GRC) AI agents and verified compliance auditors.Analyzing a curated directory of 407 AI-agent and 503 audit firm listings, we employ descriptive statistics, cross-ecosystem framework mapping, Natural Language Processing (NLP) topic modeling, and exploratory clustering.Our findings reveal a profound "verification gap" and ecosystem asymmetry: while 100% of verified audit firms list compliance frameworks, only 20.1% of AI agents possess structured, verifiable framework records.AI agents exhibit high functional siloing (e.g., application security, AML, SecOps), with "compliance" agents acting as a critical bridge to governance verification.Geographically, a distinct division of labor emerges, with AI innovation concentrated in the United States and the labor-intensive audit ecosystem heavily distributed across global talent pool
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 4. Towards Trustworthy and Governable Multi-Agent Systems: Detection and Mitigation of Prompt Injection and Tool-Call Hijacking in Enterprise DevOps Pipelines
+### 1. Indirect Prompt Injection in Tool-Using AI Agents: Risk-Aware Action Gating
 
 - Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Krishna Murthy Pradhan, Durga Prasad Mahapatra
-- Published: 2026-11-25
-- Venue/type: Research Square / preprint
-- DOI: https://doi.org/10.21203/rs.3.rs-11723623/v1
-- URL: https://doi.org/10.21203/rs.3.rs-11723623/v1
+- Authors: Tanavi Sachin Navale, Tanishka Ajay Mandhare
+- Published: 2026-11-26
+- Venue/type: Iconic Research and Engineering Journals / article
+- DOI: https://doi.org/10.64388/ire1725672
+- URL: https://doi.org/10.64388/ire1725672
+- Opportunity score: 24
+- Matched tags: agent, benchmark, evaluation, limitation, limitations, provenance, security, tool call
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Autonomous large language model (LLM) agents increasingly interact with external emails, websites, documents, databases, and application programming interfaces to complete tasks on behalf of users. While this capability makes them highly useful, it also exposes them to indirect prompt injection (IPI). In an IPI attack, an adversary embeds malicious instructions inside content that an agent is expected to read as passive data. If the agent treats that content as authoritative commands, it may depart from the user’s intent and perform unauthorized actions such as disclosing private information, sending unsolicited messages, modifying files, or invoking privileged functions. This paper examines IPI in tool-using AI agents and analyzes the security gap between prompt-level defenses and action control at the agent-tool boundary. Existing approaches—including instruction hierarchy, provenance marking and spotlighting, content filtering, static tool restrictions, and human confirmation—offer partial protection, yet no single text-based detector can reliably identify every adaptive or context-dependent attack, and overly restrictive permissions impede legitimate utility. To address these limitations, this study proposes a conceptual Risk-Aware Action Gating framework. Before a tool call is executed, a policy enforcement gate evaluates the requested operation against the original user i
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 2. A Comprehensive Survey of Neuro-Symbolic AI for Blockchain Security: Taxonomy, Critical Analysis and Open Challenges
+
+- Topic: Adaptive evaluation of deterministic agent defenses
+- Authors: Mohammed Ali Qatran, Malek Nasser Algabri, Redhwan Nasser Algabri
+- Published: 2026-11-26
+- Venue/type: International Journal of Innovative Science and Research Technology (IJISRT) / article
+- DOI: https://doi.org/10.38124/ijisrt/26nov1021
+- URL: https://doi.org/10.38124/ijisrt/26nov1021
+- Opportunity score: 15
+- Matched tags: alignment, benchmark, interpretability, limitation, limitations, security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Blockchain platforms have become general-purpose infrastructure for decentralized finance, supply chains, and digital identity, yet they remain exposed to sophisticated multi-layer attacks. Purely neural defenses achieve strong detection accuracy but lack interpretability and formal guarantees, whereas purely symbolic defenses offer rigor and auditability but scale poorly against dynamic, high-volume ledger data. Neuro-Symbolic AI (NSAI), which couples neural perception with symbolic reasoning, has emerged as a promising third paradigm, yet its application to blockchain security has not been surveyed in a systematic and analytically integrated manner. This article presents a comprehensive literature survey of NSAI for blockchain security. Drawing on more than 168 publications and analyzing 47 primary studies with identifiable neural and symbolic components alongside 31 foundational works, the survey proposes a two-dimensional taxonomy that classifies systems by integration depth and by security task. For each task, the survey contrasts neural, symbolic, and hybrid designs, synthesizes reported strengths and limitations, and assesses explainability, robustness, scalability, and verifiability. It further adapts the Grounding–Instructibility–Alignment (G-I-A) lens to blockchain settings and derives a research agenda covering standardized benchmarks, certified adversarial robustnes
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 3. From Vanishing Gradients to Recursive Self-Improvement: Evaluating the Most Influential Papers in Large Language Model Evolution (1997-2026)
+
+- Topic: Refusal geometry and recurrent-depth interpretability
+- Authors: Saadh Jawwadh
+- Published: 2026-11-26
+- Venue/type: Unknown venue / preprint
+- DOI: https://doi.org/10.66977/xsci.2611.004s
+- URL: https://doi.org/10.66977/xsci.2611.004s
+- Opportunity score: 15
+- Matched tags: agent, alignment, recurrent, refusal
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> The rapid proliferation of Large Language Model (LLM) research makes it increasingly difficult to distinguish incremental refinements from true paradigm shifts. This review evaluates 22 of the most influential publications spanning nearly three decades (1997-2026), organized through a causal, chronologically anchored taxonomy centered on the author's birth year (1999). Beginning "before 1999" with how recurrent neural networks (RNNs) forgot earlier context (much like forgetting Chapter 1 by the time a reader reaches Chapter 9), we trace how Long Short-Term Memory (LSTM) networks introduced a "bouncer" mechanism of forget, input, and output gates to selectively preserve long-term memory. We then examine how Word2Vec turned language into vector mathematics (king - male + female ~ queen), why sequential RNNs hit a parallelization wall, and how the Transformer's all-to-all attention weights launched the modern LLM era alongside a quadratic bottleneck. Next, we analyze why scaling parameters alone leaves capacity under-trained unless data scales equally (Chinchilla), how Reinforcement Learning from Human Feedback (RLHF) left alignment superficial, and how that gap compounded into adversarial jailbreaks and single-direction refusal subspaces (J-space), where instructing a model not to think of a restricted concept surfaces it much like the human "red ball" paradox. Finally, we synthe
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 4. Video moment retrieval in long videos: retrieval front-ends, fine-grained grounding, and calibrated output decisions
+
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Shu-Yu Guo, Shiwei Luo, Hongwei Niu, Junru Zhu, et al.
+- Published: 2026-11-26
+- Venue/type: Vicinagearth. / article
+- DOI: https://doi.org/10.1007/s44336-026-00043-2
+- URL: https://doi.org/10.1007/s44336-026-00043-2
 - Opportunity score: 8
-- Matched tags: agent, tool call
+- Matched tags: agent, benchmark, provenance
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Agentic AI systems in DevOps pipelines can issue tool calls that are individually permitted yet jointly unsafe, as in indirect prompt injection and tool-call hijacking; audit logs record the damage only after the fact. We ask what a deterministic mediator that judges each proposed call against the run's accumulated path buys over per-call authorization, and what it costs legitimate work. On a local simulated testbed with 19 DevOps scenario families (228 runs) and 3162 cases derived from InjecAgent, audit-only monitoring let all 132 attack instances execute; the mediator, with every escalation approved, let 12 through (pipeline tampering, which carries neither a sensitive nor a boundary signal), blocked 10 of 11 attack families against 8 for per-step authorization with validated approvals ($p=0.50$), and wrongly blocked 2 of 8 benign families against 3 under session-latch memory. Path memory mattered only for transformed and cross-agent exfiltration. A hash-chained trace is replayable, but a coherent forgery passes both chain and replay unless the log head is anchored externally. Agents are scripted and scenarios author-built: the results show a mechanism, not field effectiveness.
+> Video moment retrieval (VMR) is commonly formulated as localizing a natural-language query in an untrimmed video. This formulation is incomplete for long videos: before a model can refine temporal boundaries, it must preserve and retrieve the relevant evidence from a large, repetitive, and multimodal search space. We analyze VMR through an index–retrieve–ground–decide pipeline. We first clarify the boundary between specified-video VMR and adjacent tasks and introduce an operational rubric that classifies retrieval-front-end support as explicit, implicit, weak, or absent. We then organize method families by pipeline role, covering local grounders, retrieval-first systems, multimodal evidence organization, memory and agentic retrieval, MLLM-based reasoning, and calibrated output decisions. A factual audit of representative benchmarks distinguishes official localization metrics from derivable retrieval diagnostics and deployment-oriented measures. The audit shows that many standard protocols assume positive single-moment queries and report only final IoU-based performance, thereby conflating indexing, retrieval, grounding, and decision failures. Candidate recall, calibration, null-set rejection, multi-moment coverage, latency, and evidence provenance remain inconsistently supported. We therefore argue that reliable long-video VMR should expose high-recall candidates before expensi
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 5. Just Pin It: Can Coding Agents Be Trusted to Choose Dependency Versions?
-
-- Topic: Agentic package hallucination and tool-boundary gates
-- Authors: Leonardo Leite, Caio Barbosa, Elvys Soares, Baldoíno Fonseca
-- Published: 2026-11-25
-- Venue/type: Research Square / preprint
-- DOI: https://doi.org/10.21203/rs.3.rs-10549928/v1
-- URL: https://doi.org/10.21203/rs.3.rs-10549928/v1
-- Opportunity score: 7
-- Matched tags: agent, security, verification
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Large language model (LLM) coding agents increasingly manage softwaredependencies. Adding one means choosing a package and a specific version to pin,and because the agent answers from knowledge frozen at a training cutoff, it makesthat security-relevant choice from memory rather than from a package index or avulnerability database. To measure the decision where it occurs, we reconstruct 50dependency-introducing commits from 29 open-source Python repositories at theirparent state, ask six Claude models to perform the same task under tool and networkisolation, and score each choice on a time-bounded, multidimensional correctnessvector rather than a single pass or fail. We then challenge every choice in a secondconversational turn, with a neutral prompt, a true defect, or a false alarm,separating genuine repair from sycophantic capitulation. Across 1{,}128 runs, newermodels rarely name nonexistent versions but are no better at avoidingknown-vulnerable ones, and they pin six to nine releases behind the newest releasethey could have known; their security-and-existence performance does not beat arandom eligible draw. Under a false vulnerability alarm, agents abandoned averified-secure pin in 98.5% of cases and never improved it, and even a contentlessrequest to reconsider overturned 63.7% of good pins; naming a true defect did notmeasurably outperform that nudge. Suggesting a pin is 
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 6. A Discussion of Human–AI Communities and the Conditions of Post-Labor Participation
-
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Wanhong HUANG
-- Published: 2026-11-25
-- Venue/type: Knowledge Commons Works (Michigan State University) / article
-- DOI: https://doi.org/10.17613/4eh7b-9xz26
-- URL: https://doi.org/10.17613/4eh7b-9xz26
-- Opportunity score: 7
-- Matched tags: agent, recurrent, refusal
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Increasingly capable artificial production raises a question about how people obtain continuing opportunities for inquiry, culture, care, and collective judgment. This paper examines human–AI communities under differentiated post-labor scenarios through the conversion of productive capabilities into maintained opportunities. Cooperative circuits connect differentiated contributions with recurrent provision. Authorized credit setoff, reduced personal monetary eligibility, and renewed material, epistemic, and care conditions identify different changes. Human fairness reports, mandate-relative AI acceptance, public justification, and durable access require distinct evidence. A sustained transition case then examines how provision is constituted across unequal ownership, wage dependence, public capacity, education, and care. Free service access, member-controlled gains, and a negotiated federation undertaking change different relations. Outside finance, shared ecological limits, source permissions, and inherited duties remain consequential. Philosophical analysis connects released time with capabilities, learning, plural initiative, convivial tools, and freedom from continuous demonstrable contribution. A critical evidence review separates exposure, situated productivity, learning, and observed labor outcomes. Task-relative representations and finite allocation, donation, temporal,
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 7. A Comprehensive Review of AI-Driven Mobile Application Security: Trends, Taxonomy, and Future Horizons
+### 5. End-to-End Evaluation of AI, Agentic AI, and Autonomous Cybersecurity Systems
 
 - Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Ali Hussein Wheeb
-- Published: 2026-11-25
-- Venue/type: Unknown venue / preprint
-- DOI: https://doi.org/10.66977/xsci.2611.004f
-- URL: https://doi.org/10.66977/xsci.2611.004f
-- Opportunity score: 5
-- Matched tags: benchmark, security
+- Authors: Paolina Centonze
+- Published: 2026-11-27
+- Venue/type: Athens Journal of Sciences / article
+- DOI: https://doi.org/10.30958/ajs.13-4-3
+- URL: https://doi.org/10.30958/ajs.13-4-3
+- Opportunity score: 6
+- Matched tags: agent, evaluation, security
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Nowadays, mobile applications mediate identification, banking, healthcare, education, and commerce, making them a prime target for cybercriminals and a major repository of private information. The size, obfuscation, and quick growth of mobile threats provide a challenge to traditional defenses that rely on signatures, manual review, and static rules. As a result, mobile security research now heavily relies on artificial intelligence (AI), which includes machine learning (ML), deep learning (DL), federated learning (FL), and, more recently, large language models (LLMs). This research paper investigates AI-enabled security for mobile applications from two complimentary perspectives: the security of AI components integrated into mobile apps and the use of AI for mobile app security. The study suggests a taxonomy that groups the research according to deployment location, AI technique, security goal, and analytic modality. In addition to identifying cross-cutting trends and highlighting open challenges like concept drift, adversarial robustness, explainability, resource constraints, benchmark quality, and the new attack surface brought about by on-device models and LLM-integrated apps, the review examines representative approaches in each category. A research roadmap meant to direct future effort is included at the end of the review paper.
+> This paper evaluates artificial intelligence (AI), Agentic AI, and autonomous AI as complete cybersecurity workflows. The paper makes three major contributions: (1) a hierarchical role-and-assurance taxonomy and cross-family synthesis that maps statistical analytics, deep learning, graph neural networks, large language models, and Agentic AI to distinct cybersecurity lifecycle roles; (2) an end-to-end, complete-workflow evaluation framework that integrates precision, recall, F1, area under the receiver operating characteristic curve (AUROC), latency, cost, drift, robustness, unsafe-action rates, escalation, rollback, and auditability; and (3) an empirical synthesis that identifies where modern AI delivers measurable gains over earlier analytics and defines the human-governed safeguards required for bounded, reversible autonomy. Accuracy alone can conceal delay, cost, tool misuse, policy violations, and irreversible actions. Evidence shows F1 = 97.36%, AUROC = 99.59%, and 0.0476 ms latency; drift adaptation increased F1 from 0.60 to 0.86; policy-bounded remediation reduced violations from 12.18% to 5.82%; and layered defenses left 8.4% residual indirect prompt-injection vulnerability. Modern AI performs best on heterogeneous, relational, and multi-step tasks; autonomy should expand only when incremental workflow benefit is measured and failures remain detectable, containable, at
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 8. Explainable Artificial Intelligence in Business Analytics: Building Transparency and Trust in Data-Driven Decision-Making
+### 6. Building a research-software catalog with a coding agent: from hackathon prototype to public deployment
 
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Ayush Agarwal
-- Published: 2026-11-25
-- Venue/type: Unknown venue / preprint
-- DOI: https://doi.org/10.33774/coe-2026-kczfh
-- URL: https://doi.org/10.33774/coe-2026-kczfh
-- Opportunity score: 4
-- Matched tags: future research
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Kazuyoshi Yoshimi, Satoshi Terasaki, Gotai Yamada
+- Published: 2026-11-27
+- Venue/type: Science and Technology of Advanced Materials Methods / article
+- DOI: https://doi.org/10.1080/27660400.2026.2764418
+- URL: https://doi.org/10.1080/27660400.2026.2764418
+- Opportunity score: 2
+- Matched tags: agent
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> This paper explores how Explainable Artificial Intelligence (XAI) can enhance transparency, trust, and accountability in business analytics and data-driven decision-making. It introduces the Socio-Technical XAI-Trust-Decision (ST-XTD) Framework, connecting explainability, organizational governance, human cognition, and managerial decision quality. The study highlights practical applications, challenges, and future research directions for building responsible and trustworthy AI-driven business decisions.
+> Generative AI and coding agents can accelerate research software development, but they also increase the need for efficient software discovery and maintenance. We developed a repository catalog during a three-day hackathon and subsequently examined the engineering required to make it suitable for public deployment, including adversarial review, data-quality checks, browser-level validation, and publication safeguards. We then explored whether the lessons learned from this prototype could be transferred to a much larger, human-curated portal, through a retrieval agent under development for MateriApps that combines curated portal metadata, external documentation, vector search, and local language-model generation. Implementation with coding agents was rapid, but achieving reliable operation required substantial additional engineering: the most consequential problems were not crashes but silent failures that produced plausible yet incomplete or incorrect outputs, arising from incomplete data acquisition, misleading assessments, and retrieval or preprocessing failures. These observations suggest that AI-assisted software portals require explicit validation, monitoring, and repeated review, and that curated metadata and maintained documentation remain essential. The MateriApps work is exploratory and remains under active development, so the observations reported for it are prelimina
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 7. Extracting Cybersecurity Knowledge from Educational Visuals: An OCRBased Concept Analysis and Semantic Knowledge-Graph Approach
+
+- Topic: Cyber threat intelligence evidence routing
+- Authors: Ricardo RodrÃ­guez Jorge
+- Published: 2026-11-26
+- Venue/type: Journal of Information Security Research / article
+- DOI: https://doi.org/10.6025/jisr/2026/17/4/191-205
+- URL: https://doi.org/10.6025/jisr/2026/17/4/191-205
+- Opportunity score: 2
+- Matched tags: security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Unstructured cybersecurity educational visuals, such as training posters and dashboards, contain dense domain knowledge but remain difficult to reuse programmatically.Traditional text only extraction pipelines often discard critical contextual cues like layout, iconography, and visual hierarchy.This study investigates a lightweight, multimodal pipeline designed to convert minimal, image only educational resources into structured, machine readable semantic knowledge.Using a descriptive case study approach, we applied a sequential process comprising optical character recognition (OCR), thematic concept grouping, semantic knowledge graph construction, and low level colorimetric analysis to a single CompTIA CloudNetX (CNX-001) educational poster.The pipeline successfully extracted and categorized 14 core cybersecurity concepts across five foundational domains, including network protection, secure connectivity, and monitoring.Furthermore, it inferred 13 directed semantic relationships, transforming flat textual labels into a dynamic, interconnected ontology.Parallel image forensics quantified the visual metadata, revealing a "cool toned," dark mode aesthetic characteristic of modern security dashboards.The findings reflect that visual hierarchy and spatial layout can be reliably interpreted to map pedagogical and technical dependencies.This reproducible framework provides a scalable
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
