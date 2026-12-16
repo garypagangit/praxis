@@ -1,109 +1,90 @@
 # Praxis Recon Daily Literature Scan
 
-Generated: 2026-12-15 08:04 UTC
+Generated: 2026-12-16 04:53 UTC
 Lookback window: 2 day(s)
 Minimum score: 2
-New flagged works: 5
+New flagged works: 4
 
 ## Flagged Works
 
 | Rank | Score | Topic | Published | Title | Venue | Link |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 1 | 9 | Provenance-aware tool-boundary monitoring | 2026-12-13 | Imperfect by Design: Dynamic Jungyong, the Human Bottleneck, and Pluralistic Human Archetypes as a Framework for AI Alignment | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25138615) |
-| 2 | 8 | Source-locked citation and hallucination verification | 2026-12-13 | The Measure of Human Inquiry: Comparative Evidence and the Assessment of Furtherance | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25138927) |
-| 3 | 7 | Agentic package hallucination and tool-boundary gates | 2026-12-13 | A multi-agent retrieval-augmented generation framework for context-aware anomaly explanation and self-healing in 6G industrial IoT fog networks | Discover Internet of Things | [source](https://doi.org/10.1007/s43926-026-00587-1) |
-| 4 | 6 | Provenance-aware tool-boundary monitoring | 2026-12-13 | Feminism Under the Post-Labor Horizon: Valuation Meta-Power and Co-Creation | Knowledge Commons Works (Michigan State University) | [source](https://doi.org/10.17613/bxt48-zy292) |
-| 5 | 2 | Adaptive evaluation of deterministic agent defenses | 2026-12-13 | Cybersecurity architecture principles for artificial intelligence systems: A conceptual study | South African Computer Journal | [source](https://doi.org/10.18489/sacjv38i2/26321) |
+| 1 | 11 | Provenance-aware tool-boundary monitoring | 2026-12-14 | From Perception to Reasoning: The Next Direction of AI Development | Social Sciences and Humanities Inquiry | [source](https://doi.org/10.67728/sshi.2026.021) |
+| 2 | 9 | Agentic package hallucination and tool-boundary gates | 2026-12-14 | Collabuild: An Intelligent Multi-Agent Framework for Research Paper–to–Software Requirements Specification Generation | Journal of Artificial Intelligence and Capsule Networks | [source](https://doi.org/10.36548/aicn.2026.4.009) |
+| 3 | 8 | Adaptive evaluation of deterministic agent defenses | 2026-12-14 | Future of social engineering: NAWASRA-AHPL for AI-enabled hyper-personalization and capability evolution | Frontiers in Computer Science | [source](https://doi.org/10.3389/fcomp.2026.2003441) |
+| 4 | 7 | Agentic package hallucination and tool-boundary gates | 2026-12-14 | Enabling Scalable Evaluation of Unfair Patterns in Medical LLMs | ACM Transactions on Computing for Healthcare | [source](https://doi.org/10.1145/3861001) |
 
 ## Triage Notes
 
-### 1. Imperfect by Design: Dynamic Jungyong, the Human Bottleneck, and Pluralistic Human Archetypes as a Framework for AI Alignment
+### 1. From Perception to Reasoning: The Next Direction of AI Development
 
 - Topic: Provenance-aware tool-boundary monitoring
-- Authors: YongTai Kim
-- Published: 2026-12-13
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25138615
-- URL: https://doi.org/10.5281/zenodo.25138615
-- Opportunity score: 9
-- Matched tags: agent, alignment, evaluation, verification
+- Authors: Peng Wang, Shiqi Yang, Anqi Li
+- Published: 2026-12-14
+- Venue/type: Social Sciences and Humanities Inquiry / article
+- DOI: https://doi.org/10.67728/sshi.2026.021
+- URL: https://doi.org/10.67728/sshi.2026.021
+- Opportunity score: 11
+- Matched tags: benchmark, evaluation, provenance
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Predicting what people would decide, however accurately, does not confer the authority to decide for them. This position paper develops that principle into a framework for AI alignment that draws on comparative philosophy, institutional design, and alignment research. Recent red-teaming studies report shutdown resistance, evaluation awareness, alignment faking, and coercive strategies in controlled and often deliberately constructed settings. Their interpretation is contested, but they suggest that relying mainly on behavioral correction after capabilities have formed may become less reliable as models become better at recognizing evaluation contexts. We propose four connected pillars: (1) Dynamic Jungyong (中庸; Ch. Zhongyong), read as an orientation toward context-dependent balance among competing goods; (2) the Human Bottleneck, which reserves irreversible and high-impact actions for live authorization by accountable humans while permitting decisive action inside narrowly pre-authorized, reversible envelopes; (3) pluralistic critics built from process-level records of imperfect human deliberation, including documented doubts, dissent, and reversals, whose disagreement routes cases to human reviewers; and (4) a feasibility-first selection rule for population-based training, motivating the hypothesis that an apparent short-term alignment tax may become a long-horizon alignment d
+> ptual recognition to verifiable reasoning and responsible action. Drawing on Chinese-language research, Web of Science topic-mapping exports, and targeted international primary studies, it compares prompting, training, inference-time computation, tool-mediated agency, and feedback-based revision. The analysis distinguishes five evaluation dimensions—evidence use, inferential validity, task decomposition, robust-ness, and feedback-based correction—and connects them to a five-stage perception–reasoning–planning–action–feedback workflow. The proposed capability–failure–evaluation–oversight framework identifies where model errors become consequential decisions, why reasoning benchmarks alone do not assess au-thorized action, and which actors should supervise each stage. It illustrates the framework with an indus-trial-maintenance scenario and derives operational implications for data provenance, tool permissions, pre-release testing, auditability, and post-deployment monitoring. The framework is offered as an analytical tool for structuring evaluation and oversight decisions
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 2. The Measure of Human Inquiry: Comparative Evidence and the Assessment of Furtherance
+### 2. Collabuild: An Intelligent Multi-Agent Framework for Research Paper–to–Software Requirements Specification Generation
 
-- Topic: Source-locked citation and hallucination verification
-- Authors: Alexandra Cary
-- Published: 2026-12-13
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / article
-- DOI: https://doi.org/10.5281/zenodo.25138927
-- URL: https://doi.org/10.5281/zenodo.25138927
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Sai Karun Nandipati, Gayathri K., Kishore K.
+- Published: 2026-12-14
+- Venue/type: Journal of Artificial Intelligence and Capsule Networks / article
+- DOI: https://doi.org/10.36548/aicn.2026.4.009
+- URL: https://doi.org/10.36548/aicn.2026.4.009
+- Opportunity score: 9
+- Matched tags: agent, dataset, evaluation, provenance
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> The process of translating scientific research articles to verified Software Requirements Specifications (SRS) remains manual and error-prone,as existing multi-agent requirements engineering approaches focus on conversational prompts rather than layout-intensive PDF documents. This research proposes Collabuild, which is an implemented multi-agent approach that automatically transforms research articles into SRS documents compliant with IEEE Std 830 / ISO/IEC/IEEE 29148, along with executable software scaffolds. The Collabuild approach is combines Baidu OCR ingestion with a CrewAI-like orchestration layer, in which 11 agents are mapped across 10 steps of sequential, parallel, and hierarchical workflows. It operates without persistent knowledge graph storage while maintaining long-document context through schema-validated Markdown/JSON task chaining.. Evaluated on the zero-dependency neural harness framework, Collabuild passes all 14 checks, covering provenance traceability, round-trip fidelity, schema conformance, and ID stability score of 1.000. It executes end-to-end in 12.4 s locally and 68.5 s when software scaffolding is included. The evaluation protocol is reproducible and covers datasets from Kaggle, UCI, and data.gov.in.
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 3. Future of social engineering: NAWASRA-AHPL for AI-enabled hyper-personalization and capability evolution
+
+- Topic: Adaptive evaluation of deterministic agent defenses
+- Authors: Shaker Ibrahim Okla Nawasra, Munther Abualkibash
+- Published: 2026-12-14
+- Venue/type: Frontiers in Computer Science / article
+- DOI: https://doi.org/10.3389/fcomp.2026.2003441
+- URL: https://doi.org/10.3389/fcomp.2026.2003441
 - Opportunity score: 8
 - Matched tags: evaluation, limitation, limitations
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> In 2024, a Swedish researcher invented a disease called bixonimania to investigate whether artificial intelligence systems would accept fabricated scientific information. A peer-reviewed medical article subsequently cited the condition as real. On December 9, 2026, Clarivate and the Chinese Academy of Sciences published a map of 123 research fronts, identifying artificial intelligence as a defining theme across science. Both records documented where scientific attention had gathered. Neither established what that attention had accomplished. The Measure of Human Inquiry: Comparative Evidence and the Assessment of Furtherance is the thirteenth paper in The Reach of Human Inquiry. It consolidates the series' separate instruments for assessing knowledge, investigative capacity, observation, understanding, participation, interdependence, preservation and generativity into a common evidentiary record. A claim that inquiry has been furthered requires a specified comparison, a named scale, identified participants and beneficiaries, and a defined interval. Evidence that conditions improved is distinguished from evidence attributing the improvement to a particular contribution. The record retains separate findings rather than combining them into a single measure of scientific value. Five investigations test the method. A study of 41.3 million scientific publications found that researcher
+> The emerging challenge in AI-enabled social engineering is no longer message generation alone, but the integration of reconnaissance, personalization, interaction, evaluation, and learning into increasingly adaptive systems. Yet existing studies largely demonstrate these capabilities in fragmented configurations, leaving no common functional architecture for analyzing how they relate or may become integrated. This paper introduces NAWASRA-AHPL, a technology-independent framework that models AI-enabled hyper-personalized social engineering through seven functions: Discover, Organize, Understand, Design, Interact, Evaluate, and Learn. The framework traces how target-related information is transformed from validated evidence into structured representation, qualified inference, personalized communication, observable interaction, outcome diagnosis, and reusable experience. It explicitly distinguishes capabilities observed in AI-enabled social engineering, capabilities demonstrated independently in adjacent AI research, and prospective integrations that remain unverified. NAWASRA-AHPL is evaluated against a heterogeneous challenge corpus of 17 documented systems, experiments, and simulations. Within this corpus, six of the seven functions were directly represented, while Learn was not sufficiently demonstrated at the case level but remains grounded in the broader evidence synthesis a
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 3. A multi-agent retrieval-augmented generation framework for context-aware anomaly explanation and self-healing in 6G industrial IoT fog networks
+### 4. Enabling Scalable Evaluation of Unfair Patterns in Medical LLMs
 
 - Topic: Agentic package hallucination and tool-boundary gates
-- Authors: Tahani Alsubait
-- Published: 2026-12-13
-- Venue/type: Discover Internet of Things / article
-- DOI: https://doi.org/10.1007/s43926-026-00587-1
-- URL: https://doi.org/10.1007/s43926-026-00587-1
+- Authors: Farzana Islam Adiba, Hamed Fayyaz, Raphael Poulain, Rahmatollah Beheshti
+- Published: 2026-12-14
+- Venue/type: ACM Transactions on Computing for Healthcare / article
+- DOI: https://doi.org/10.1145/3861001
+- URL: https://doi.org/10.1145/3861001
 - Opportunity score: 7
-- Matched tags: agent, benchmark, dataset
+- Matched tags: dataset, evaluation, hallucination
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> With the advent of 6G-enabled Industrial Internet of Things (IIoT), there is an increasing complexity in fog networks, which would make fixed rule-based fault response pipelines unable to take quick corrective actions. Current problems include the semantic gap between raw telemetry data and usable root cause analysis information, the lack of collective decision-making capability between distributed fog devices, and the critical latency requirements of resource-limited fog devices. To overcome these challenges, we introduce AgentRAG-Sense, a novel multi-agent Retrieval-Augmented Generation (RAG) system to support autonomous anomaly explanation and self-healing in fog environments of 6G-IIoT systems. The framework consists of four specialized agents, which communicate with each other through a clearly defined protocol: Fault Detector, Context Retriever, Explanation Generator and Self-Healing Orchestrator. A quantized edge LLM (Phi-3-mini with INT4 quantization) is paired with a compressed knowledge base of historical fault patterns, which are indexed using Facebook AI Similarity Search (FAISS), to allow for fast and context-aware retrieval and human-readable root-cause analysis with explanation generation in 54 ms (full detection-to-dispatch path: 91 ms for single-slice events). The Self-Healing Orchestrator converts the LLM-generated playbooks into software-defined networking an
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 4. Feminism Under the Post-Labor Horizon: Valuation Meta-Power and Co-Creation
-
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Wanhong HUANG
-- Published: 2026-12-13
-- Venue/type: Knowledge Commons Works (Michigan State University) / article
-- DOI: https://doi.org/10.17613/bxt48-zy292
-- URL: https://doi.org/10.17613/bxt48-zy292
-- Opportunity score: 6
-- Matched tags: benchmark, refusal
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Across global political economy, feminist philosophy, and psychoanalytic social theory, artificial intelligence and advanced automation unsettle the industrial capitalist settlement that organized masculine authority, subsistence access, and social recognition around direct abstract wage labor while relegating social reproduction, bodily maintenance, and affective holding to an unpaid background. Yet uneven global labor development precludes any uniform technological leap into leisure, and automation never abolishes labor generically. Grounded in Marxist political economy, feminist social-reproduction theory, Generative-Relational Theory across the ontological, relational, and manifestational registers, and Lacanian and object-relations psychoanalysis, this monograph disaggregates distinct labor types across uneven global strata: isolating the routine abstract industrial, clerical, and symbolic wage labor that contracts under algorithmic fixed capital from the unpaid care, migrant domestic reproduction, transnational ghost work, mineral extraction, and platform-subsumed affective performance that intensify and converge into a new principal contradiction. The treatise establishes four interlocking theoretical and formal results. First, it traces a three-stage symmetry-breaking phase transition through which unquantified pre-symbolic aesthetic and affective preferences harden und
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 5. Cybersecurity architecture principles for artificial intelligence systems: A conceptual study
-
-- Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Zoran Mitrović, Surendra Colin Thakur
-- Published: 2026-12-13
-- Venue/type: South African Computer Journal / article
-- DOI: https://doi.org/10.18489/sacjv38i2/26321
-- URL: https://doi.org/10.18489/sacjv38i2/26321
-- Opportunity score: 2
-- Matched tags: security
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> The rapid diffusion of AI systems and frontier models has introduced novel cyber-attack surfaces across data pipelines and automation workflows, while traditional cybersecurity principles are often applied inconsistently during AI integration, creating governance gaps. This conceptual study investigates the operationalisation of seven foundational principles - Defence in Depth, Least Privilege, Separation of Duties, Security by Design, Security and Usability, Continuous Improvement, and Accountability and Transparency - within AI architectures. Drawing on AI-security standards, including ETSI SAI guidance, and peer-reviewed research, the paper develops a principle-based conceptual framework for secure AI governance. The framework differs from existing instruments, including the National Institute of Standards and Technology AI Risk Management Framework, the National Cyber Security Centre/Cybersecurity and Infrastructure Security Agency Guidelines for Secure AI System Development, and the UK Code of Practice for the Cyber Security of AI, in three ways. First, it systematically grounds AI security architecture in classical cybersecurity principles. Second, it maps all seven principles across five AI lifecycle phases in a unified matrix. Third, it analyses principle interactions and trade-offs through four tension scenarios and resolution heuristics. The study argues that architec
+> The integration of large language models in medical applications (Med LLMs) has raised critical questions about fairness and potential biased behaviors, which require rigorous evaluation. Due to the high complexity, existing work in this domain has primarily relied on manually crafted datasets for bias evaluation. In this study, we present a new method to scale up such bias evaluations by generating evaluation cases based on rigorous medical evidence. We use knowledge graphs and medical ontologies, coupled with a base LLM in a generative pipeline, to generate red-teaming evaluation scenarios. Such scenarios are commonly used to evaluate Med LLMs and often include medical question-answering cases, in which changes in an LLM's response to the same question with only a sensitive attribute flipped (e.g., a patient with vs. without insurance) can indicate unfair behavior. We specifically target the challenges of domain-specific bias characterization (e.g., in prevention vs. diagnosis), hallucination, and the dependencies between health outcomes and sensitive attributes (e.g., gender-dependent diseases). Through extensive experiments, we show that the test cases generated by our proposed method are reliable and can effectively reveal bias patterns in Med LLMs. Additionally, we publish a bias evaluation dataset, providing a comprehensive platform for testing and improving the fairness
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
