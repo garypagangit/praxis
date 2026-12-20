@@ -1,274 +1,300 @@
 # Praxis Recon Daily Literature Scan
 
-Generated: 2026-12-19 15:37 UTC
+Generated: 2026-12-20 15:53 UTC
 Lookback window: 2 day(s)
 Minimum score: 2
-New flagged works: 15
+New flagged works: 23
 
 ## Flagged Works
 
 | Rank | Score | Topic | Published | Title | Venue | Link |
 | --- | ---: | --- | --- | --- | --- | --- |
-| 1 | 17 | Source-locked citation and hallucination verification | 2026-12-17 | Decoupling Neural Perception from 50-Digit Symbolic Verification: Dual-Specialist On-Device LoRA Routing and Empirical Meta-Science Across 10,613 Clinical, Scientific, and AI Benchmark Records | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25324273) |
-| 2 | 10 | Adaptive evaluation of deterministic agent defenses | 2026-12-17 | From the Internet of Things to the Internet of Agents: Networking Infrastructure for Autonomous AI Systems | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25330979) |
-| 3 | 9 | Agentic package hallucination and tool-boundary gates | 2026-12-17 | Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence | PLoS Computational Biology | [source](https://doi.org/10.1371/journal.pcbi.1015015) |
-| 4 | 9 | Cyber threat intelligence evidence routing | 2026-12-17 | A Penetration Testing Architecture for Civil Aircraft Avionics Networks Based on Large Language Model | Aerospace | [source](https://doi.org/10.3390/aerospace13121202) |
-| 5 | 8 | Provenance-aware tool-boundary monitoring | 2026-12-17 | GASEO: Copyright and License Identification Within an Intent-Driven Generative AI and Search Engine Orchestration Architecture | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25312501) |
-| 6 | 7 | Adaptive evaluation of deterministic agent defenses | 2026-12-17 | Salvaged Value Models: Guiding RL-Trained Agents at Inference Makes Them Safer at Matched Tokens | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25345431) |
-| 7 | 6 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support | International Journal of Applied Earth Observation and Geoinformation | [source](https://doi.org/10.1016/j.jag.2026.105721) |
-| 8 | 6 | Adaptive evaluation of deterministic agent defenses | 2026-12-17 | The Operational Incorporation of Knowledge: Artificial Intelligence and the Architecture of Learned Conduct | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25345237) |
-| 9 | 5 | Provenance-aware tool-boundary monitoring | 2026-12-18 | BIOLOGENCE™: An Evidence-Qualified Framework for Representing, Testing and Governing Biologically Inspired Capabilities in Artificial Intelligence Systems | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25361933) |
-| 10 | 4 | Provenance-aware tool-boundary monitoring | 2026-12-17 | An agentic AI environment to support biomedical research in collaborative academic environments | Computational and Structural Biotechnology Journal | [source](https://doi.org/10.34133/csbj.0333) |
-| 11 | 4 | Provenance-aware tool-boundary monitoring | 2026-12-17 | Mandate Before Prompt: Agents, Loops and Graphs as a Management Design Problem. A Conceptual Framework for Hybrid Management Systems | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25339550) |
-| 12 | 3 | Adaptive evaluation of deterministic agent defenses | 2026-12-17 | The supervision paradox: AI capability growth and the case for usage contraction in high-loss domains | Journal of Responsible Technology | [source](https://doi.org/10.1016/j.jrt.2026.100202) |
-| 13 | 2 | Adaptive evaluation of deterministic agent defenses | 2026-12-17 | A Smart Worm Needs No Swarm: Local Reasoning, Self-Sufficient Propagation, and Why Containment Must Happen on the Wire | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25343454) |
-| 14 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-17 | ESCA 2.0 — Extension Edition : A Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and aPost-Quantum Door;and a Referee-Grade Evaluation of the MSPS Chips andFabrication Machines | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25311408) |
-| 15 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-17 | Silicon Verdict: Testing circuit rankings before fabrication | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25341250) |
+| 1 | 17 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | Domain Tools Make the Agent: Design Principles for Scientific Tool Ecosystems from the AtomGPT.org Super App Store | ChemRxiv | [source](https://doi.org/10.26434/chemrxiv.15014357/v1) |
+| 2 | 16 | Provenance-aware tool-boundary monitoring | 2026-12-19 | Integrating Blockchain and neuromorphic computing for secure autonomy in IoT and cyber-physical systems | Discover Computing | [source](https://doi.org/10.1007/s10791-026-10832-4) |
+| 3 | 14 | Source-locked citation and hallucination verification | 2026-12-18 | Addressable, Reversible, and Epistemically Calibrated External Memory for Zero-KV Linear Matrix-Recurrent Models: Live WKV-7 State Un-Reading, Four-Tier Q14.18 Integer Cartridges (ARKMEM01/02), and Subjective-Logic Sequential Decision Gating (Arkon v1.0.8) | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25373010) |
+| 4 | 11 | Adaptive evaluation of deterministic agent defenses | 2026-12-18 | A Measurement Study of Deterministic Mediation for AI Agent Tool Calls | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25365155) |
+| 5 | 9 | Adaptive evaluation of deterministic agent defenses | 2026-12-19 | SAVE-Guard: Diagnosing and Fixing Structured-Data Failures in Open-Source Prompt-Injection Classifiers | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25401126) |
+| 6 | 8 | Agentic package hallucination and tool-boundary gates | 2026-12-19 | CaveAgent: Transforming LLMs into Stateful Runtime Operators | ACM Transactions on Intelligent Systems and Technology | [source](https://doi.org/10.1145/3872974) |
+| 7 | 8 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25391085) |
+| 8 | 7 | Adaptive evaluation of deterministic agent defenses | 2026-12-18 | Host-Enforced Role-Based Communication Restraints for Securing LLM-Based Agents Against Prompt Injection | Information | [source](https://doi.org/10.3390/info17121309) |
+| 9 | 6 | Source-locked citation and hallucination verification | 2026-12-18 | PADA-M1 (English Edition): Natural Philosophy of Life Immortality \| A Falsifiable Hypothesis System on Sleep and Aging | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25390202) |
+| 10 | 5 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | GASEO Software Vulnerability Search: An Intent-Driven Software Security Retrieval Capability within a Unified Generative AI and Search Engine Orchestration Architecture | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25381681) |
+| 11 | 5 | Provenance-aware tool-boundary monitoring | 2026-12-18 | The Continuity Harness: A Contract for Sound Re-entry into Agent Work | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25396862) |
+| 12 | 4 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | SDLC-ОРІЄНТОВАНІ АРХІТЕКТУРНІ ШАБЛОНИ ДЛЯ ФРЕЙМВОРКІВ АВТОМАТИЗАЦІЇ РОЗРОБКИ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ З ІНТЕГРАЦІЄЮ ШТУЧНОГО ІНТЕЛЕКТУ | Scientific periodicals of Ukraine | [source](https://ric.zp.edu.ua/article/view/381794) |
+| 13 | 4 | Adaptive evaluation of deterministic agent defenses | 2026-12-18 | The Sluice Gate Principle: Legitimate Authority and Adversarial Exposure in Autonomous Cybersecurity | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25385385) |
+| 14 | 3 | Provenance-aware tool-boundary monitoring | 2026-12-18 | Epistemic Governance and Assessment Validity in the Age of Generative AI: A Comparative Institutional Analysis of Higher Education Policy Frameworks, Cognitive Offloading, and Scholarly Integrity | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25390224) |
+| 15 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-19 | ESCA 3.0 — Extension EditionA Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and aPost-Quantum Door;and a Referee-Grade Evaluation of the MSPS CFabrication Machines | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25401046) |
+| 16 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-19 | BEYOND THE IRON TRIANGLE TOWARDS INTELLIGENT AND RESPONSIBLE PROJECT MANAGEMENT IN THE DIGITAL AGE | Journal for Social Science Studies | [source](https://doi.org/10.84066/jsssv4i8i2026103) |
+| 17 | 2 | Agentic package hallucination and tool-boundary gates | 2026-12-18 | Harnessing LLMs: Languages, Models and Control for Agentic Software Engineering | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25381246) |
+| 18 | 2 | Adaptive evaluation of deterministic agent defenses | 2026-12-18 | Scalable Criminal Attempt | Pepperdine Digital Commons (Pepperdine University) | [source](https://digitalcommons.pepperdine.edu/plr/vol54/iss1/8) |
+| 19 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-18 | Facial recognition technology in Brazilian law enforcement: towards minimum standards for its ethical implementation | Law Ethics & Technology | [source](https://doi.org/10.55092/let20260016) |
+| 20 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-18 | Protocols for Continuity: Auditing Derived Status in Agent Coordination Specifications | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25396872) |
+| 21 | 2 | Provenance-aware tool-boundary monitoring | 2026-12-18 | The Mirror and the Menagerie: How Artificial Intelligence Will Change Humanity and Animal Life | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25376511) |
+| 22 | 2 | Source-locked citation and hallucination verification | 2026-12-18 | Guideline-Aware Multi-Branch Multi-Agent Retrieval for Similar Patient Cases | Research Square | [source](https://doi.org/10.21203/rs.3.rs-11916879/v1) |
+| 23 | 2 | Mixture-of-experts router observability | 2026-12-18 | Institutions of human organisation and groups of language-model agents | Zenodo (CERN European Organization for Nuclear Research) | [source](https://doi.org/10.5281/zenodo.25397649) |
 
 ## Triage Notes
 
-### 1. Decoupling Neural Perception from 50-Digit Symbolic Verification: Dual-Specialist On-Device LoRA Routing and Empirical Meta-Science Across 10,613 Clinical, Scientific, and AI Benchmark Records
+### 1. Domain Tools Make the Agent: Design Principles for Scientific Tool Ecosystems from the AtomGPT.org Super App Store
+
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Kamal Kumar Choudhary
+- Published: 2026-12-18
+- Venue/type: ChemRxiv / preprint
+- DOI: https://doi.org/10.26434/chemrxiv.15014357/v1
+- URL: https://doi.org/10.26434/chemrxiv.15014357/v1
+- Opportunity score: 17
+- Matched tags: agent, evaluation, hallucination, provenance, safety, security, tool call
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Hallucination and sycophancy remain major barriers to reliable scientific use of large language models (LLMs). Retraining can address them, but it is costly and model-specific. An alternative is to ground LLMs in domain tools that return verifiable computations and traceable results: a tool call returns a value that can be traced, re-run, and checked, where a model alone returns only a claim. This Perspective argues that scientific agent capability depends less on raw model intelligence than on the breadth, quality, and agent-readiness of the tools an agent can call: domain tools make the agent. We review agentic systems for chemical, materials, and biomedical research, comparing their scope, planning, openness, interoperability, provenance, and evaluation. We then examine AtomGPT.org, a browser-based platform offering a still-growing set of 135 app cards, mostly in materials science and usually backed by one or more peer-reviewed articles, published or in preparation, through 294 MCP-listed endpoint operations organized into six Model Context Protocol (MCP) category tools. From this case study we derive design principles for tools intended for autonomous use, explain why more tools do not necessarily improve agent performance, and discuss escalation from fast surrogate models to higher-fidelity methods. We emphasize that successful tool execution does not guarantee scientific 
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 2. Integrating Blockchain and neuromorphic computing for secure autonomy in IoT and cyber-physical systems
+
+- Topic: Provenance-aware tool-boundary monitoring
+- Authors: Satpal Singh Kushwaha, Prashant Hemrajani, Amit Kumar Bairwa, Arjun Singh
+- Published: 2026-12-19
+- Venue/type: Discover Computing / article
+- DOI: https://doi.org/10.1007/s10791-026-10832-4
+- URL: https://doi.org/10.1007/s10791-026-10832-4
+- Opportunity score: 16
+- Matched tags: limitation, limitations, provenance, safety, security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> As the Internet of Things (IoT) and Cyber-Physical Systems (CPS) evolve into safety- and mission-critical infrastructures, securing autonomous systems has become a central challenge. This survey explores how blockchain and neuromorphic computing, individually and jointly, can enhance the security, scalability, and resilience of such systems. The main contribution of this survey is its unified security-driven treatment of blockchain-neuromorphic integration for autonomous IoT/CPS, rather than a separate review of blockchain trust mechanisms or neuromorphic edge intelligence. We examine each technology’s security capabilities and limitations to establish their core strengths, then map key threat categories such as spoofing, tampering, denial-of-service, and privacy leakage to corresponding mitigation mechanisms. These mechanisms include consensus protocols, smart contracts, identity-management frameworks, and event-driven spiking neural networks. Drawing on recent research, we analyze threat models specific to autonomous IoT and CPS environments. We then outline how blockchain provides decentralized trust, record integrity, provenance, and auditability, while distinguishing the tamper-evidence of committed records from the veracity of the underlying physical measurement, and how neuromorphic computing enables low-power,event-driven perception and adaptive real-time control at the
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 3. Addressable, Reversible, and Epistemically Calibrated External Memory for Zero-KV Linear Matrix-Recurrent Models: Live WKV-7 State Un-Reading, Four-Tier Q14.18 Integer Cartridges (ARKMEM01/02), and Subjective-Logic Sequential Decision Gating (Arkon v1.0.8)
 
 - Topic: Source-locked citation and hallucination verification
-- Authors: Ziqi Xiao
-- Published: 2026-12-17
+- Authors: Mike Mantush
+- Published: 2026-12-18
 - Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25324273
-- URL: https://doi.org/10.5281/zenodo.25324273
-- Opportunity score: 17
-- Matched tags: benchmark, evaluation, hallucination, verification
+- DOI: https://doi.org/10.5281/zenodo.25373010
+- URL: https://doi.org/10.5281/zenodo.25373010
+- Opportunity score: 14
+- Matched tags: benchmark, hallucination, recurrent
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Automated quantitative auditing of scientific literature faces a structural precision–perception dilemma. Deterministic single-convention scripts (GRIM, GRIMMER, regular-expression statcheck) guarantee arithmetic reproducibility on flat strings but fail on multi-header LaTeX/HTML tables and table-bottom protocol footnotes—such as multi-roll evaluation averages (*avg@16), modified intention-to-treat denominators (†mITT), population dispersion (‡ddof=0), and correlated indicator residuals (§cov(e_i, e_j))—generating severe false-positive alarms. Conversely, prompting frontier large language models (LLMs) to adjudicate mathematical consistency directly in token space introduces floating-point hallucinations and cloud confidentiality risks. Here we resolve both failure modes through an air-gapped neuro-symbolic architecture (OpenAudit-Local) that assigns zero adjudicative authority to neural weights and 100% mathematical authority to a pure Python >=3.10 standard-library 50-digit symbolic microkernel (TruthLens OpenAudit v0.5.0). On-device perception is performed over a shared 4-bit backbone (Gemma-4-26B-A4B-it-4bit, 13.681 GB) by routing inputs deterministically in O(|D|) time across two coexisting 71 MB rank-stabilized low-rank adapters: a ten-modality slot specialist (lora-openaudit-slot-v6) and a cross-row footnote-binding specialist (lora-openaudit-table-v1). Across all 205 ad
+> Science ≈ Result(Criticism) | Honesty, Reproducibility, Openness Publication Status Disclosure: Self-deposited scientific systems preprint archived on CERN Zenodo (adversarially audited across 4 rounds by an independent multi-LLM Consilium to 9.90 / 10 Freeze Ready and verified by a single-load Dual-ISA Windows 11 ARM64 == Linux x86_64 and NVIDIA Tesla T4 clean-room benchmark on 32-layer RWKV7-G1n-2.9B; not peer-reviewed by an academic journal or conference). In Arkon v1.0.8, we introduce, formally analyze, and open-source a four-tier addressable, reversible ("washable"), and epistemically calibrated memory architecture (L0–L3) coupled with a pure-integer Q14.18 sequential decision gate: (1) 7/7 Bit-Exact Cross-ISA Integer Determinism (0 differing bits between Windows 11 ARM64 and Linux x86_64 from the Q14.18/BAM16/RNS boundary downward; 4,097-pt Q24 Sine LUT max error 0.9825 LSB; 100,000-step geodesic rollback 0 LSB; 20/20 SHA-256(washed) == SHA-256(never_inserted) digest equalities on 512-shard content-addressed 61-bit prime Gödel+Phasor); (2) Tier L0 Live WKV-7 Recurrent State Un-Reading via right-acting DPLR affine monoids (Phi_m, Delta_m), zero-snapshot float64 SVD Tikhonov tail un-reading (164.58x canary suppression at T=16), and Arm 3a/3b surgical middle-document excision (n=64); (3) Tiers L1–L3 Zero-Leakage Domain-Disjoint Document Ark (ROSA-256 length-preserving byte S
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 2. From the Internet of Things to the Internet of Agents: Networking Infrastructure for Autonomous AI Systems
+### 4. A Measurement Study of Deterministic Mediation for AI Agent Tool Calls
 
 - Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Ahmed Refaey Hussein, Bello Yahuza
-- Published: 2026-12-17
+- Authors: Raj Sunil Tulshan, Abbas Raftari
+- Published: 2026-12-18
 - Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25330979
-- URL: https://doi.org/10.5281/zenodo.25330979
-- Opportunity score: 10
-- Matched tags: agent, evaluation, tool call
+- DOI: https://doi.org/10.5281/zenodo.25365155
+- URL: https://doi.org/10.5281/zenodo.25365155
+- Opportunity score: 11
+- Matched tags: agent, benchmark, tool call
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Networks were built to connect people, hosts and,more recently, billions of sensors and actuators. A new class ofendpoint is now arriving: autonomous agents built around largelanguage models that keep memory, call tools, delegate workto one another and act on behalf of people and organizations. Production measurements already show that agent workloadsdiffer sharply from both conventional Internet traffic and singleshotmodel inference: sessions are stateful and long lived, eachuser request unfolds into loops of model and tool calls, contextsgrow at every step, and cached state determines cost. Interoperabilityprotocols such as the Model Context Protocol andthe Agent2Agent protocol are spreading quickly, and standardsbodies have started work on agent dialog management and agentidentity. We argue that the Internet of Agents (IoA) is firstof all a networking and systems problem, and we survey itfrom that angle, as networking for agents rather than agentsfor networking. Starting from the evolution of the Internet ofThings into the IoA, we propose an eight-dimension taxonomyand an end-to-end reference architecture in which infrastructure,connectivity, serving, communication, coordination and applicationlayers are flanked by trust, management and knowledgeplanes. We then review agent communication protocols, agenticserving and traffic engineering, integration with 6G, Open RANand core
+> Preprint. Not peer reviewed. Autonomous agents now execute tool calls across enterprise, cloud and hardware boundaries, where probabilistic guardrails cannot guarantee containment against adaptive input. This paper asks what a deterministic mediator at the execution boundary actually stops. We evaluate a user-space reference monitor that interposes on every agent tool call with canonicalization and immutable argument binding, a capability token bound to the canonicalized arguments, per-hop IP-pinned egress, and a pre-action audit commitment feeding a latching halt. Across a calibrated cyber-range batch of 170 trials over 17 attack classes and 250 public benchmark payloads, the monitor records no observed breach: 170/170 trials contained (control 170/170 breached), 250/250 payloads defended (control 250/250 breached). A 45-case language-neutral conformance suite passes with zero failures in 0.19 s, and a 210-call benign workload produces no false positive. We then remove each defence in turn. Two are shown load-bearing on a class-specific basis: with argument binding removed, credential hunting breaches in 5 of 5 trials; with nonce enforcement removed, cross-run contamination does. The other four change the outcome only for a class that also breaches under unrelated ablations, so their necessity is not established and is not claimed. Against a conventional gateway of JSON-schema
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 3. Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence
+### 5. SAVE-Guard: Diagnosing and Fixing Structured-Data Failures in Open-Source Prompt-Injection Classifiers
+
+- Topic: Adaptive evaluation of deterministic agent defenses
+- Authors: Ran Geerts
+- Published: 2026-12-19
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25401126
+- URL: https://doi.org/10.5281/zenodo.25401126
+- Opportunity score: 9
+- Matched tags: agent, benchmark, dataset, evaluation
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> LLM agents read structured tool outputs (JSON, CSV, Markdown, YAML, XML), yet open-source prompt-injection classifiers are tested mostly on plain text. Across seven open-weight classifiers and 19,125 raw structured inferences, I find three failure modes: (1) syntax punctuation pushes false-positive rates (FPR) up to 85% on paired benchmarks and 100% on wrapped external controls; (2) extra rows and JSON nesting drop Sentinel recall to 0.0%; and (3) 30-row tables push all five 512-token DeBERTa models past a truncation cliff (area under the ROC curve, AUROC = 0.500), even after fine-tuning. I introduce SAVE-Guard, a benchmark and zero-training pre-processor suite (SAVE and hardened variants) that strips syntax and max-pools per-span scores. SAVE cuts the largest FPR spikes 3.3x-11x, restores 30-row AUROC to 0.90-1.00 on 4 of 5 DeBERTa models (0.752 AUROC on prompt-guard-2-22m), and lifts Sentinel recall to 84%-88%. Basic SAVE still misses defense-aware key_injection (0%) and smuggling (0.00-0.12), SAVE+ leaves 2-word attacks at 0.24-0.68, and end-to-end (E2E) tests are underpowered. Code, datasets, pinned checkpoints, and evaluation logs: https://github.com/itsF4LCON/save-guard
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 6. CaveAgent: Transforming LLMs into Stateful Runtime Operators
 
 - Topic: Agentic package hallucination and tool-boundary gates
-- Authors: Jonathan Pena Avila, Adriana Simizo, Mauro César Cafundó Morais, Marcos Lemes Toquetão, et al.
-- Published: 2026-12-17
-- Venue/type: PLoS Computational Biology / article
-- DOI: https://doi.org/10.1371/journal.pcbi.1015015
-- URL: https://doi.org/10.1371/journal.pcbi.1015015
-- Opportunity score: 9
-- Matched tags: benchmark, limitation, limitations
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Artificial intelligence has changed how scientific software is developed, allowing researchers to produce working prototypes in hours. Coding, however, is only one step in creating a scientific tool. Developers must still establish that a tool is needed, define a testable scientific claim, demonstrate biological validity, benchmark it fairly, document its limitations, and sustain it after release. When these responsibilities are neglected, the field accumulates redundant software, weakly validated methods, and abandoned repositories. We use the term computational biology slop to describe tools released without adequate evidence of need, validity, added value, limitations, or continuity. Existing guidance has addressed AI-assisted coding and how researchers should evaluate published software, but less attention has been given to the decisions and evidence required from developers before and after release. Here, we present 10 quick tips organized across the software life cycle, from identifying a genuine capability gap and defining a defensible scope to verifying AI-suggested methods, biological validation, benchmarking, reproducible release, long-term maintenance, and eventual deprecation. Our aim is to help researchers reinvest the time saved by AI-assisted development into the evidence and continued support required for trustworthy scientific software.
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 4. A Penetration Testing Architecture for Civil Aircraft Avionics Networks Based on Large Language Model
-
-- Topic: Cyber threat intelligence evidence routing
-- Authors: Ruochen Dong, Buhong Wang, Xiangyu Xie, Siqi LI, et al.
-- Published: 2026-12-17
-- Venue/type: Aerospace / article
-- DOI: https://doi.org/10.3390/aerospace13121202
-- URL: https://doi.org/10.3390/aerospace13121202
-- Opportunity score: 9
-- Matched tags: agent, safety, security, verification
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> The civil aircraft is a typical safety-critical cyber-physical system, and cybersecurity issues caused by malicious cyberattacks will also affect flight safety. Avionics cybersecurity relies on passive defense measures such as security policy configuration, making it difficult to address zero-day vulnerabilities and advanced persistent threats. Penetration testing can uncover potential vulnerabilities and attack vectors through active verification, but it relies heavily on expert knowledge, entails high testing costs, and poses significant implementation challenges. Generative large language models can serve as a decision-making foundation to provide novel technical support for penetration testing. However, when applied to avionics networks, challenges remain in establishing a testing framework, organizing domain-specific knowledge, dynamically updating threat information, and enabling autonomous penetration testing. In order to address the aforementioned issues, a penetration testing framework for civil aircraft avionics networks based on large language models is specifically designed in this paper. It provides domain knowledge through the fine-tuning of vertical-domain large language models, enables dynamic threat intelligence updates through the construction of a threat information knowledge database, and facilitates task execution through the design of multi-agent penetrati
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 5. GASEO: Copyright and License Identification Within an Intent-Driven Generative AI and Search Engine Orchestration Architecture
-
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Jincheng Zhang
-- Published: 2026-12-17
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25312501
-- URL: https://doi.org/10.5281/zenodo.25312501
+- Authors: Maohao Ran, Zhenhua Wan, Cooper Lin, Yanting Zhang, et al.
+- Published: 2026-12-19
+- Venue/type: ACM Transactions on Intelligent Systems and Technology / article
+- DOI: https://doi.org/10.1145/3872974
+- URL: https://doi.org/10.1145/3872974
 - Opportunity score: 8
-- Matched tags: dataset, provenance
+- Matched tags: agent, tool use
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> The integration of generative artificial intelligence and Internet search is transforming how users discover, understand, access, and reuse digital information. However, locating a resource does not necessarily establish whether, or under what conditions, that resource may be reproduced, redistributed, modified, commercially used, incorporated into research, or reused in software and data-intensive projects. Search engines commonly organize results around relevance, authority, freshness, and accessibility, while copyright and license information may remain distributed across resource pages, repository metadata, license files, publisher policies, dataset documentation, and machine-readable rights statements. This creates a distinct information requirement: users need to identify not only what a resource contains and where it can be obtained, but also the copyright and licensing conditions associated with its intended use. This paper introduces Copyright and License Identification as a new extension of Generative AI and Search Engine Orchestration (GASEO). The proposed feature identifies and presents copyright notices, Creative Commons licenses, open-access license information, commercial-use restrictions, reproduction and redistribution permissions, public-data licenses, and open-source software licenses alongside original search resources. It is designed to help users understan
+> LLM-based agents remain constrained by text-centric tool-use paradigms that struggle with long-horizon tasks due to fragile multi-turn dependencies and context drift. We present CaveAgent, a framework that shifts LLM tool use from “LLM-as-Text-Generator” to “LLM-as-Runtime-Operator.” CaveAgent pairs a semantic stream for reasoning with a runtime stream backed by a persistent Python environment, which holds the state: complex Python objects (e.g., DataFrames) are injected and retrieved and persist across turns as high-fidelity external memory. A skill layer extends the Agent Skills standard with executable functions and typed objects, and the inspectable runtime lets the state an agent produces be checked programmatically. Across six LLMs, CaveAgent improves success in 11 of 12 settings on Tau \({}^{2}\) -bench (up to +13.5 percentage points on retail tasks, where the largest gains survive task-level paired intervals), and under it the three open-source models reach 94.0–94.7% on the Berkeley Function Calling Leaderboard. In a four-model token-efficiency study it has the lowest token cost per completed turn on every model (JSON function calling costs 1.10–1.66 \(\times\) as much and makes more LLM calls), and a capability-matched ablation locates the gain in how results cross the runtime boundary: agents that return results as text fail on all 468 runs whose estimated answer exc
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 6. Salvaged Value Models: Guiding RL-Trained Agents at Inference Makes Them Safer at Matched Tokens
-
-- Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Jeffrey Picel
-- Published: 2026-12-17
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25345431
-- URL: https://doi.org/10.5281/zenodo.25345431
-- Opportunity score: 7
-- Matched tags: agent, benchmark, evaluation
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Many popular reinforcement learning (RL) methods for language models, such as GRPO, do not use a value function in training. At inference time, however, we find that guiding with a value model salvaged only from a GRPO run's own training rollouts achieves more performance per inference token than the GRPO-trained policy alone, on tasks with risky (irreversible and costly) actions. Our value model is a small network reusing the policy's own hidden states that decides whether to accept the policy's proposal or ask for more candidates before each action runs (adaptive sampling). On tool-using agent benchmarks (AgentDojo and AgentDyn), facing adaptive prompt-injection attacks, the value model raises utility under attack (task completed, attack failed) from 28.9% to 42.0% (+13.1 points, 95% interval +9.9 to +16.2) against the policy set to think longer, for at least as many tokens (budget forcing). Adaptive sampling uses about 1.4 times the tokens of the policy acting at default thinking length (measured on development). At higher inference spend (about 3.5 times), the value model choosing among four candidates beats the policy judging its own candidates by +4.2 points (+2.0 to +6.5). In a second domain of planning puzzles (Blocksworld), the value model adds +5.9 points (+3.9 to +7.9). GRPO improves the policy's proposals, and the value model improves choosing among them, especially
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 7. Context-aware visual prompting: Automating geospatial web dashboards using large language models for decision support
+### 7. Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents
 
 - Topic: Agentic package hallucination and tool-boundary gates
-- Authors: Jose Tupayachi, Haowen Xu, Xiao-Ying Yu
-- Published: 2026-12-18
-- Venue/type: International Journal of Applied Earth Observation and Geoinformation / article
-- DOI: https://doi.org/10.1016/j.jag.2026.105721
-- URL: https://doi.org/10.1016/j.jag.2026.105721
-- Opportunity score: 6
-- Matched tags: agent, dataset, evaluation
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Building web-based geospatial dashboards for environmental risk analysis and decision support requires a rare mix of software engineering, UI design, and geospatial data expertise that most domain scientists lack. We present a generative AI framework that produces fully deployable, multi-page React dashboards directly from user-provided SVG wireframes and CSV data sources without manual coding. At its core, Context-Aware Visual Prompting (CAVP) extracts layout semantics and relationships from annotated wireframes and grounds them in a domain ontology of geospatial UI patterns, data-binding conventions, and best practices. A multi-agent repair loop uses build output and a runtime review pass to automatically detect and correct errors. We evaluate the framework in two phases using distinct datasets. Initial experiments evaluate three open-weight LLMs under zero-, one-, and few-shot prompting. The scaled-up evaluation uses Qwen3.8-27B to generate three-page applications across data-source, spatial-analysis, and complexity settings. Few-shot, ontology-grounded prompting improves geovisualization performance. Across 168 scenarios and 840 runs, repair achieves 99.9% build success and 83.8% full rendering. Pass@5 reveals 32.7%, compared with 14.3% for Pass@1 after repair (13.3% before repair). A deployed prototype SMARTGISCAVP demonstrates the approach.
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 8. The Operational Incorporation of Knowledge: Artificial Intelligence and the Architecture of Learned Conduct
-
-- Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Alexandra Cary
-- Published: 2026-12-17
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / article
-- DOI: https://doi.org/10.5281/zenodo.25345237
-- URL: https://doi.org/10.5281/zenodo.25345237
-- Opportunity score: 6
-- Matched tags: agent, safety, security
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> In a 2026 investigation of artificial intelligence agent memory, researchers introduced rules into persistent memory stores and subsequently recorded their cancellation. The stores retained the cancellations, yet some continued retrieving the superseded rules ahead of their replacements. Agents consulting those memories selected cancelled instructions in approximately 43 percent of tested attempts. The scenarios concerned consequential actions, including deleting backups, bypassing login requirements and approving transactions beyond authorized limits. The memory systems were not necessarily malfunctioning. They were retrieving information according to relevance, without reliably distinguishing whether the retrieved instructions retained authority. The investigation illustrates a fundamental distinction: preserving knowledge about a rule does not establish that subsequent conduct will be governed by the rule currently in force. The Operational Incorporation of Knowledge: Artificial Intelligence and the Architecture of Learned Conduct examines how acquired knowledge becomes an effective condition of later action. Its governing proposition is that acquisition, retention and operational incorporation are separate achievements. An intelligent system may identify a mistake, retain the resulting lesson and accurately describe the appropriate correction while continuing to reproduce t
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 9. BIOLOGENCE™: An Evidence-Qualified Framework for Representing, Testing and Governing Biologically Inspired Capabilities in Artificial Intelligence Systems
-
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Rashon Rahming
+- Authors: Daniel Kwaku Ntiamoah Addai, Samuel Teming Amoako, Kingsley Albert Egyir
 - Published: 2026-12-18
 - Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25361933
-- URL: https://doi.org/10.5281/zenodo.25361933
+- DOI: https://doi.org/10.5281/zenodo.25391085
+- URL: https://doi.org/10.5281/zenodo.25391085
+- Opportunity score: 8
+- Matched tags: agent, evaluation, safety, security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Attackers now use large language models (LLMs) to plan intrusions and to generate commands at run time; one model provider reported a campaign in which, by its estimate, the model performed most of the operational work. After landing on an endpoint, an attacker uses what the endpoint offers: vulnerable software, weak configuration, built-in administration tools and logs that are missing or unread. Defenders handle these four surfaces with separate tools and at human speed. We present Holdfast, a design that gives defenders machine-speed planning without giving a model unchecked power over their machines. It applies Switchboard, our architecture for context-grounded, closed-loop LLM orchestration through endpoint agents that contain no AI, to four planes: (a) inventory of every installed application, package and library, matched against open vulnerability data and threat intelligence, with verified fixes; (b) configuration review and hardening; (c) audit, restriction and monitoring of living-off-the-land tools; and (d) log review and logging optimization. Deterministic services, not the model, decide whether a version is vulnerable or a setting weak; the model plans and explains per-platform actions from live per-endpoint context. Every change passes a safety envelope enforced outside the model: human approval is bound to the exact plan and its preconditions, rollouts wait on a 
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 8. Host-Enforced Role-Based Communication Restraints for Securing LLM-Based Agents Against Prompt Injection
+
+- Topic: Adaptive evaluation of deterministic agent defenses
+- Authors: Aanik Ghosh, William Edward Hahn
+- Published: 2026-12-18
+- Venue/type: Information / article
+- DOI: https://doi.org/10.3390/info17121309
+- URL: https://doi.org/10.3390/info17121309
+- Opportunity score: 7
+- Matched tags: agent, alignment, verification
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> A tool that an assistant needs for legitimate work can also carry out an unwanted action. We implemented Role-Based Communication Restraints (RBCR) in a planner, executor, and reviewer workflow. On selected AgentDojo tasks, we combined bounded adaptive searches, comparisons on fixed inputs, and execution records to determine which safeguards intervened and whether the user’s task finished. When the attacker needed an excluded tool, a single agent with the same tool permissions matched full RBCR’s zero observed attack successes at lower cost. On two email tasks that required sending mail, the tool allowlist alone permitted disclosure of a simulated verification code in all 12 direct-injection runs per task. Full RBCR completed each task without disclosure in 10/12 runs. A single agent checking the recipient’s domain achieved 12/12 at lower cost. On Slack, the policy audit allowed all three intended congratulations it evaluated under a link prohibition, but the task-alignment audit vetoed two. When the unwanted link appeared in channel data, full RBCR withheld the channel lists needed to identify the recipient and completed the task once in 24 runs. These cases show where checking a permitted action helped and where an earlier check deprived the agent of evidence needed for legitimate work.
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 9. PADA-M1 (English Edition): Natural Philosophy of Life Immortality | A Falsifiable Hypothesis System on Sleep and Aging
+
+- Topic: Source-locked citation and hallucination verification
+- Authors: Billy Ma
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25390202
+- URL: https://doi.org/10.5281/zenodo.25390202
+- Opportunity score: 6
+- Matched tags: benchmark
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> In July 2026, before any literature audit, evidence grading or falsification criterion existed, the author wrote a single autobiographical manuscript around one untrained intuition: adenosine is both a sleep substance and an aging substance. Sleep, in its telling, consumes adenosine; light acts through melatonin on adenosine; and the long accumulation of adenosine leads to aging. Half the book is personal — family, schooling, five all-night vigils and years of insomnia. Its mechanism is not the point today: the mechanistic errors, the overreach from single-person observation to universal claim, and the ethical and stylistic lapses have been corrected one by one in Appendix 5 of M2, twelve items in all. What survived is a set of three questions that still carry the corpus: sleep and aging may share one molecular pathway; light may sit upstream of it; individual variation may have a molecular basis. Those three intuitions were later demoted to conjectures, rewritten as falsifiable propositions and fitted with criteria — that work is M2. M1 is archived as written, untouched, for intellectual history only, and is not a citation benchmark. In relation to the rest of the corpus: M1’s value is intellectual history alone — it preserves the first intuitions and the errors; M2 tightens those intuitions into falsifiable propositions and corrects the errors one by one. To understand what P
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 10. GASEO Software Vulnerability Search: An Intent-Driven Software Security Retrieval Capability within a Unified Generative AI and Search Engine Orchestration Architecture
+
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Jincheng Zhang
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25381681
+- URL: https://doi.org/10.5281/zenodo.25381681
 - Opportunity score: 5
-- Matched tags: evaluation, verification
+- Matched tags: security, verification
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> BIOLOGENCE™ establishes an interdisciplinary scientific and technological framework for the systematic characterization, representation, measurement, engineering, validation and governance of biologically inspired capabilities across artificial intelligence and computational systems. Originated by Rashon Rahming, the framework integrates principles from systems biology, computer science, cybernetics, computational intelligence, information science, formal systems engineering and scientific verification and validation. Its foundational architecture introduces the Biologentics Method™, a fifteen-stage scientific lifecycle governed by five advancement gates; the Periodic Table of Biologence™, comprising eighty functional capability positions organized across twenty scientific families and four recurring operational roles; and a sixteen-layer Artificial Biological Intelligence (ABI) reference architecture. The framework establishes independent relationships between scientific claims, biological and engineering evidence, operational authority and technological embodiment. Its Universal Capability Contract integrates functional specifications, contextual applicability, interoperability, evidence requirements and independently established permissions. Five cumulative conformance profiles establish requirements for information interchange, controlled execution, reproducible experimenta
+> The increasing complexity of modern software ecosystems has made the discovery, interpretation, and verification of publicly disclosed software vulnerabilities an essential requirement for software developers, cybersecurity researchers, system administrators, security engineers, and technology organizations. Software vulnerabilities are documented across multiple information sources, including the Common Vulnerabilities and Exposures (CVE) system, the National Vulnerability Database (NVD), vendor security advisories, operating-system security bulletins, open-source package vulnerability databases, security patches, technical reports, and vulnerability disclosure records. Although these sources provide important security information, users must frequently identify the appropriate databases, formulate specialized queries, distinguish affected software versions from fixed versions, and locate the original advisories and remediation materials independently. This paper introduces Software Vulnerability Search as a new specialized search capability within Generative AI and Search Engine Orchestration (GASEO). The capability is designed to identify publicly disclosed vulnerabilities affecting software products, operating systems, software components, libraries, dependencies, and development frameworks. It supports the discovery of CVE identifiers, affected software versions, vulnerabi
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 10. An agentic AI environment to support biomedical research in collaborative academic environments
+### 11. The Continuity Harness: A Contract for Sound Re-entry into Agent Work
 
 - Topic: Provenance-aware tool-boundary monitoring
-- Authors: Timothy Wu, Tyler S. Browne, Mohamed Meawad, Hagar E. Emam, et al.
-- Published: 2026-12-17
-- Venue/type: Computational and Structural Biotechnology Journal / article
-- DOI: https://doi.org/10.34133/csbj.0333
-- URL: https://doi.org/10.34133/csbj.0333
-- Opportunity score: 4
-- Matched tags: agent, security
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> Agentic artificial intelligence (AAI) is increasingly used by biomedical scientists, where it has substantially lowered the difficulty of integrating computational, statistical and data-science approaches into day-to-day research activities, assisting with project design, analysis and manuscript preparation. Significant barriers remain, however, which are unlikely to be removed solely by releasing more capable AI models. Meaningful use still demands a technical fluency that many biomedical researchers lack: a PI and their lab members must learn how to use the AAI system, establish standard operating procedures (SOPs) for managing, sharing and curating data, and enforce rules that address data privacy and security. Existing commercial AAI systems, which were designed primarily for software engineering purposes, need to be significantly re-purposed for biomedical-related data science. We present Murmurent, shared software that sits beneath the agentic AI and provides the skills, procedures and protections to address the concerns above, removing the need for a lab to develop them independently. This includes (1) infrastructure to support projects and so-called choreographies involving multiple group members; (2) a set of specialized agents each dedicated to typical biomedical data science tasks including software and statistical development, data visualization, literature search, 
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 11. Mandate Before Prompt: Agents, Loops and Graphs as a Management Design Problem. A Conceptual Framework for Hybrid Management Systems
-
-- Topic: Provenance-aware tool-boundary monitoring
-- Authors: Christian Abegglen, David Wang
-- Published: 2026-12-17
+- Authors: Rashid Azarang
+- Published: 2026-12-18
 - Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25339550
-- URL: https://doi.org/10.5281/zenodo.25339550
-- Opportunity score: 4
-- Matched tags: agent, security
+- DOI: https://doi.org/10.5281/zenodo.25396862
+- URL: https://doi.org/10.5281/zenodo.25396862
+- Opportunity score: 5
+- Matched tags: agent, verification
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Organizations increasingly deploy systems based on large language models (LLMs) that act on delegated tasks, iterate in feedback loops and coordinate with other agents in graphs. We argue that the central governance problem of such systems is the gap between what an agent can do and what it may do: protocol connections such as the Model Context Protocol expand an agent's technical capability without expanding its mandate, and human approval degrades into ritual once loop output approaches review capacity. This conceptual paper develops a management vocabulary for these problems from management and AI research and from the authors' practitioner synthesis for StGallen imt Business School. It shows that four overlapping forms of organizational AI use (chatbots, agents, loops and graphs) are positions on three dimensions, namely interaction versus delegation, control logic and coordination topology, rather than a maturity ladder. It formalizes an agentic work system as a graph of human, agent and tool nodes governed by mandates and embedded in a technical harness, and defines a coherence gap between capability and rights, mandate conflict, an autonomy bound and an oversight ratio, which a stylized queueing model links to review backlog. Six propositions follow: harness design explains value beyond model capability; governance incidents rise with the coherence gap rather than with c
+> Persistent records do not make agent work safe to resume. Persistence asks whether a successor can retrieve a record. Continuity asks whether the records a successor consults distinguish the histories that call for different next steps. We report fourteen catalogue entries from the author's estate: four failures and one degradation observed in operation, one failure measured in a controlled study, and eight probed defects. In the lead case, a scheduled agent was refused access on 84 consecutive activations while its scheduler recorded no failure, and a successor session recorded the gap as fixed. The records persisted. The records the scheduler consulted could not tell work done from work refused, and the record the successor consulted could not tell an agent that never ran from one that was refused. We model re-entry as knowledge of a next step's conditions, and credit each result to its source. The model gives a three-valued rule: advance when a step's condition is established, decline when it is refuted, and otherwise expose what is unknown, with a way to settle it, or an escalation. We state the Continuity Harness, a re-entry contract for successors that share neither the predecessor's runtime nor its authority: eight requirements, each an invariant with a reference realization, and nineteen conformance scenarios. A theorem states when the harness's readiness test is never 
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 12. The supervision paradox: AI capability growth and the case for usage contraction in high-loss domains
+### 12. SDLC-ОРІЄНТОВАНІ АРХІТЕКТУРНІ ШАБЛОНИ ДЛЯ ФРЕЙМВОРКІВ АВТОМАТИЗАЦІЇ РОЗРОБКИ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ З ІНТЕГРАЦІЄЮ ШТУЧНОГО ІНТЕЛЕКТУ
+
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: С. O. Чайковський, Н. C. Кравець
+- Published: 2026-12-18
+- Venue/type: Scientific periodicals of Ukraine / article
+- DOI: not provided
+- URL: https://ric.zp.edu.ua/article/view/381794
+- Opportunity score: 4
+- Matched tags: agent, evaluation
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Context. Large language models are widely used across all phases of the software development lifecycle, including requirements analysis, code generation, test automation, code review, and documentation. Despite this widespread adoption, integration of AI into developer toolchains remains fragmented. Many development teams continue to use ad-hoc scripts, isolated prompt chains, and vendor-specific integrations that lack systematic design. Although architectural guidance is available for general AI systems and machine learning pipelines, there is currently no formalized, technology- and methodology-independent set of architectural patterns for multi-role LLM-integrated SDLC automation frameworks that support simultaneous integration of multiple AI providers, external development tools, and developer roles within a unified framework. Objective. This study formalizes four SDLC-oriented architectural patterns by identifying, naming, and justifying their structural roles in the design of AI-enabled software development lifecycle automation frameworks. These patterns are retrospectively validated against external open-source reference implementation. Method. Four architectural patterns were derived by analyzing structural concerns unique to multi-role AI-integrated SDLC automation: Job–AI Operation Decomposition, Technology-Agnostic AI Abstraction, Unified Integration Abstraction, and
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 13. The Sluice Gate Principle: Legitimate Authority and Adversarial Exposure in Autonomous Cybersecurity
 
 - Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Hiroki Naito
-- Published: 2026-12-17
-- Venue/type: Journal of Responsible Technology / article
-- DOI: https://doi.org/10.1016/j.jrt.2026.100202
-- URL: https://doi.org/10.1016/j.jrt.2026.100202
+- Authors: John F. Ryder
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25385385
+- URL: https://doi.org/10.5281/zenodo.25385385
+- Opportunity score: 4
+- Matched tags: evaluation, security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> The capacity to learn from an adversary does not confer the authority to determine what may be placed at risk in acquiring that knowledge. The increasing accessibility of computational resources and artificial intelligence may produce a structural asymmetry between distributed adversarial capability and institutionally governed defensive capacity. Autonomous cybersecurity systems offer a potential response through accelerated detection, adaptation, deception and threat investigation. However, acquiring knowledge concerning previously uncharacterised threats may require defenders to tolerate or deliberately increase certain forms of adversarial exposure. This paper proposes the Sluice Gate Principle, a governance constraint separating the epistemic value of adversarial interaction from the legitimate authority to incur additional consequential exposure. The framework extends the author's Field-First Gated Action and Adaptive Pragmatic Calibration Integrated Research Programme, published in May 2026, and the trajectory-headroom and Terminal Constraint Principle developed in When Authority Outruns Assurance, published in August 2026. It also draws upon subsequent research into evidential integrity, causal independence and governed contextual adaptation. Four necessary conditions are proposed for mandates permitting exposure for knowledge: Epistemic necessity and proportionality. I
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 14. Epistemic Governance and Assessment Validity in the Age of Generative AI: A Comparative Institutional Analysis of Higher Education Policy Frameworks, Cognitive Offloading, and Scholarly Integrity
+
+- Topic: Provenance-aware tool-boundary monitoring
+- Authors: Rodrigo Pantoja Navajas
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25390224
+- URL: https://doi.org/10.5281/zenodo.25390224
 - Opportunity score: 3
 - Matched tags: verification
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Human oversight is a load-bearing premise of AI governance: in several regimes, human review determines which obligations apply. We examine when this premise fails for verification-based oversight, where a designated human checks AI outputs before they take effect. It fails when accountability for detected errors falls on reviewers or deployers, reviewer capacity is bounded, and output from open populations persistently outgrows it. Review then becomes nominal by throughput alone; short-term evidence that fluent AI output undermines error recognition affects how early, not whether. Because feedback responds only to detected errors, undetected harms are externalized and surface as threshold shocks. We analyze how these dynamics limit six oversight configurations. As capability grows, the share of AI output that oversight in high-loss domains can responsibly approve contracts. Friction is the one human role that keeps functioning under load; bounding inflow to reviewer capacity (flow design) is a necessary complement to other safeguards.
+> Generative artificial intelligence (GenAI) poses fundamental challenges to assessment validity, academic integrity, and the preservation of human epistemic agency in higher education. This expanded integrative critical review and conceptual comparative institutional policy analysis examines three regulatory paradigms: prohibitive surveillance, transactional disclosure, and process-oriented epistemic governance. The study integrates theoretical perspectives on argument-based validity, cognitive offloading, evaluative judgment, ecological institutional policy, and epistemic justice, incorporating selected academic literature and institutional evidence available through November 12, 2026. As its original conceptual contribution, the paper introduces the Tripartite Epistemic Governance Matrix (TEGM), structured around three complementary dimensions: Epistemic Boundary Specification. Process-Verified Assessment Architecture. Evaluative Judgment Scaffolding. The framework incorporates operational decision rules, source-to-claim verification protocols, non-compensatory safeguards, institutional implementation strategies, privacy and equity considerations, and a preregisterable empirical research agenda. Particular attention is devoted to comparative institutional implementation conditions across OECD and Latin American higher education contexts, including disparities in technological 
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 13. A Smart Worm Needs No Swarm: Local Reasoning, Self-Sufficient Propagation, and Why Containment Must Happen on the Wire
-
-- Topic: Adaptive evaluation of deterministic agent defenses
-- Authors: Francesco Trama
-- Published: 2026-12-17
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / article
-- DOI: https://doi.org/10.5281/zenodo.25343454
-- URL: https://doi.org/10.5281/zenodo.25343454
-- Opportunity score: 2
-- Matched tags: agent
-- Why flagged: Matches Praxis topic terms and opportunity language.
-
-Abstract excerpt:
-
-> On December 14, 2026, ESET Research disclosed NemesIIS Autohunt, a self-spreading worm that exploits a pre-authentication remote code execution flaw in ASP.NET on .NET Framework (CVE-2026-142748). Microsoft confirmed it the next day. Scanning for vulnerable servers had begun on December 4, four days before the patch. By December 16, ESET had blocked more than 26 million exploitation attempts and recorded more than 540,000 web-shell detections. The vulnerable component also sits inside industrial software: Rockwell Automation lists FactoryTalk View SE, which uses IIS to move data between HMI servers and clients, and Siemens lists SENTRON Powermanager V8 to V10. The fix requires a full server reboot, a leaked machine key stays valid after patching, and no fix is listed for Windows Server 2012 or 2012 R2. Alana Murray made two corrections that this paper adopts. Today's worm is automation, not artificial intelligence. And redundancy protects against hardware failure, not against a worm that reaches both servers. The second point generalizes: redundancy is engineered for independent failures, and a worm produces correlated ones. This is a conceptual threat-model and pre-registered experimental-protocol paper; it reports no lab results. It asks what changes when the automation is replaced by reasoning. It forces the blurred terms "AI worm," "agentic worm" and "AI swarm" into testabl
-
-Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
-
-### 14. ESCA 2.0 — Extension Edition : A Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and aPost-Quantum Door;and a Referee-Grade Evaluation of the MSPS Chips andFabrication Machines
+### 15. ESCA 3.0 — Extension EditionA Typed Bridge Language for Determinism, Bell Non-Localityand General Relativity;Closure of the SESI–CSL–GR Hypotheses by Discharge;Cosmic Expansion, Dark Energy, Wormholes, AGI and aPost-Quantum Door;and a Referee-Grade Evaluation of the MSPS CFabrication Machines
 
 - Topic: Provenance-aware tool-boundary monitoring
 - Authors: PAI and Mrs.Yoon A Limsuwan, PAI, Yoon A Limsuwan
-- Published: 2026-12-17
+- Published: 2026-12-19
 - Venue/type: Zenodo (CERN European Organization for Nuclear Research) / article
-- DOI: https://doi.org/10.5281/zenodo.25311408
-- URL: https://doi.org/10.5281/zenodo.25311408
+- DOI: https://doi.org/10.5281/zenodo.25401046
+- URL: https://doi.org/10.5281/zenodo.25401046
 - Opportunity score: 2
 - Matched tags: evaluation
 - Why flagged: Matches Praxis topic terms and opportunity language.
@@ -279,21 +305,147 @@ Abstract excerpt:
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
-### 15. Silicon Verdict: Testing circuit rankings before fabrication
+### 16. BEYOND THE IRON TRIANGLE TOWARDS INTELLIGENT AND RESPONSIBLE PROJECT MANAGEMENT IN THE DIGITAL AGE
 
 - Topic: Provenance-aware tool-boundary monitoring
-- Authors: Nazeeh Abdul-Hadi
-- Published: 2026-12-17
-- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
-- DOI: https://doi.org/10.5281/zenodo.25341250
-- URL: https://doi.org/10.5281/zenodo.25341250
+- Authors: Muhammad Imran Majeed, Sahar Munir, Sana Saleem, Adnan Adeel, et al.
+- Published: 2026-12-19
+- Venue/type: Journal for Social Science Studies / article
+- DOI: https://doi.org/10.84066/jsssv4i8i2026103
+- URL: https://doi.org/10.84066/jsssv4i8i2026103
 - Opportunity score: 2
 - Matched tags: evaluation
 - Why flagged: Matches Praxis topic terms and opportunity language.
 
 Abstract excerpt:
 
-> Which equivalent circuit should an optimizer choose, and can a test chip reveal a mistake? Silicon Verdict freezes choices before later evaluations and reports the excess period of a wrong decision. Of 103 pairs strictly ordered by both generic depth and a routed FPGA estimate, 39 reverse. On 88 held-out coefficient pairs, a fixed two-map shortlist incurs 2.848% mean loss against 4.960% for a learned proposal with fallback in a routed ASIC model. On two one-tile layouts the winner by worst-copy static timing changes from Signed to Binary when programs exchange positions. We find 818 input and bit combinations with directed paths on all 16 arithmetic copies. None clears a stricter screen for observing both boundaries. On three selected inputs, direct-drive transistor simulations match all 48 bit forecasts at the registered spacing. Only 15 full bytes are correct. A clock correction reduces modeled error by more than 7 ps against a fixed offset, yet the proposed threshold reader cannot certify that difference on these traces. No Silicon Verdict chip or FPGA board has been measured.
+> Artificial intelligence (AI) is changing how projects are planned, monitored, governed and learned from, while digital transformation is changing the organisational conditions in which projects create value. This article synthesises both developments through a PRISMA-guided systematic review of peer-reviewed literature on AI, digital transformation and project management. The review examines where AI is used across the project life cycle, which organisational capabilities allow AI-enabled project practices to produce value, and which risks require explicit governance. Evidence is strongest for predictive support in cost, schedule and risk management, and for digital infrastructures such as building information modelling, enterprise systems and digital twins. Generative AI is extending support from analysis towards drafting, summarisation, stakeholder communication and knowledge retrieval, but empirical evidence on sustained project outcomes remains limited. The synthesis shows that technology adoption alone does not explain performance. Value depends on data quality, process integration, human judgement, leadership, competencies and accountable decision rights. The article proposes an integrated framework linking digital foundations, AI capability, human–AI collaboration, project governance and multidimensional project success. It closes with a research agenda emphasising longi
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 17. Harnessing LLMs: Languages, Models and Control for Agentic Software Engineering
+
+- Topic: Agentic package hallucination and tool-boundary gates
+- Authors: Nicola Mezzetti
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25381246
+- URL: https://doi.org/10.5281/zenodo.25381246
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Software engineering is a process of transforming knowledge. A need expressed by a personmust be translated into a specification, then into design decisions and ultimately into software. The software, in turn, must be able to evolve without losing the properties that remain relevant. At each step, the way in which knowledge is represented and used changes. The meaning ofthe information and obligations to be preserved, however, must not change without a decisionauthorising that change. The introduction of large language models (LLMs) makes it possible to automate some ofthese transformations. A model can interpret an incomplete description, establish connectionsbetween heterogeneous sources, formulate design alternatives, produce code or suggest achange. This capability is particularly valuable when the problem cannot be solved solely byapplying transformation rules that have already been codified. The same capability introduces a difficulty. An LLM generates results through a process basedon a probabilistic model: the plausibility of a response does not guarantee its correctness. Evenwhen a configuration makes generation repeatable, it does not necessarily make the meaningof the result correct. Over a sequence of transformations, an inaccurate interpretation maybecome the premise for further interpretations and propagate all the way to implementation.A requirement omitted durin
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 18. Scalable Criminal Attempt
+
+- Topic: Adaptive evaluation of deterministic agent defenses
+- Authors: Ido Kilovaty
+- Published: 2026-12-18
+- Venue/type: Pepperdine Digital Commons (Pepperdine University) / article
+- DOI: not provided
+- URL: https://digitalcommons.pepperdine.edu/plr/vol54/iss1/8
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Criminal attempt presupposes a human actor. Traditional attempt doctrine assesses moral culpability through the lens of mens rea and actus reus occurring in temporal proximity. Recent advancements in autonomous algorithmic agents undermine this fundamental assumption. These systems are capable of perceiving environments, formulating plans, and executing actions without human intervention or oversight. The rise of these agents, acting at lightning speeds and at scale, collapses the traditional criminal attempt timeline, creating a potential doctrinal void and criminal immunity pocket that current criminal law fails to address. When a human operator tasks an autonomous agent to hack a third party, they surrender the ability to control the specific steps taken to accomplish the crime. While traditional attempt doctrine focuses on distinguishing preparation from perpetration by relying on the actor’s temporal and spatial proximity to the crime’s completion, autonomous agents render these factors obsolete. Because these agents execute crimes remotely and instantaneously, the “substantial step” occurs not at the moment of the intrusion but at the time of deployment. This Article argues that to effectively address this phenomenon, attempt liability must focus on the surrender of control rather than the proximity to success.
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 19. Facial recognition technology in Brazilian law enforcement: towards minimum standards for its ethical implementation
+
+- Topic: Provenance-aware tool-boundary monitoring
+- Authors: Pedro Zucchetti Filho
+- Published: 2026-12-18
+- Venue/type: Law Ethics & Technology / article
+- DOI: https://doi.org/10.55092/let20260016
+- URL: https://doi.org/10.55092/let20260016
+- Opportunity score: 2
+- Matched tags: security
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Facial Recognition Technology (FRT) is rapidly expanding across Brazilian law enforcement. Yet, its deployment operates within a landscape of ‘governance by absence’, characterized by legislative gaps, fragmented acquisition, opaque public procurement, and limited institutional oversight. This article examines how minimum technical, organizational, and institutional safeguards can address the governance challenges associated with FRT in Brazilian policing. Using a socio-legal methodology, the study combines a brief analysis of FRT, the Brazilian legal framework, and public procurement rules with an analysis of international standards, including International Organization for Standardization (ISO)/International Electrotechnical Commission (IEC) frameworks, and case studies of municipal and state FRT acquisitions across Brazil. The article argues that mitigating FRT’s risks, including algorithmic opacity, unethical data collection, and biased outcomes, requires treating FRT as a complex socio-technical AI system. Given the expansion of FRT in Brazil in the absence of comprehensive federal legislation governing data processing and FRT in criminal justice settings, governance should shift toward an ex ante model combining administrative procurement rules, sound technical standards, and enforceable independent oversight. The analysis indicates that public security agencies have used
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 20. Protocols for Continuity: Auditing Derived Status in Agent Coordination Specifications
+
+- Topic: Provenance-aware tool-boundary monitoring
+- Authors: Rashid Azarang
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25396872
+- URL: https://doi.org/10.5281/zenodo.25396872
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Agent coordination protocols derive statuses from their records, and later sessions act on them. An implementation can conform to its specification while a status asserts more than its inputs determine. A status is adequate when each definite value it gives is true. For a status computed from a fixed input, its read set, this holds exactly when the status is definite only where every admitted execution with the same input agrees on the named property, and gives the correct value there. Two admitted executions with the same input that differ in the property, where the status is definite, witness inadequacy. The principle is not new. We audit, in retrospect, three of the author's specifications; each passes its own suite. We record thirteen instances in seven classes and two latent hazards. The author coded them, assisted by two AI coders of different vendors. As coded, none is inadequate under the specification's own text, eight are criticisms of a name, two are ambiguities, two contradict a stated principle and one depends on a consumer's reading; eight contested assignments put the first count between none and five. Most runs behind the audit are not deposited. Two registered audits of outside software, with stated deviations, counted, by a weaker rule, two and eight statuses in inventories of eleven chosen, not rates of inadequacy; six of the eight can be checked; two are wit
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 21. The Mirror and the Menagerie: How Artificial Intelligence Will Change Humanity and Animal Life
+
+- Topic: Provenance-aware tool-boundary monitoring
+- Authors: Agam Singh
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25376511
+- URL: https://doi.org/10.5281/zenodo.25376511
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Artificial intelligence is often described either as humanity's salvation or as its replacement. Both stories are too simple, and both leave out most of the living world. This paper reviews evidence, available as of 18 December 2026, on how AI is changing human work, education, healthcare, science, creativity, democracy, economic inequality, relationships, existential risk, consciousness debates, longevity, space exploration, and the climate — and, with equal seriousness, how it is changing the lives of animals: wildlife conservation, farmed-animal welfare, cultivated meat, pets and veterinary care, animal-communication research, habitat modelling, new risks of surveillance and exploitation, animal ethics and legal personhood, and de-extinction. Three findings recur. First, transformation rather than simple replacement is the best-supported near-term account of work, but benefits and burdens are unequal by income, gender, occupation, and country. Second, design decides outcomes: guardrailed AI tutors can outperform active-learning classrooms while unguardrailed answer machines harm learning, a pattern also seen in medicine, veterinary practice, and livestock monitoring. Third, AI is already a powerful listening and watching instrument for other species — thousands of bird species identified by sound, anti-poaching patrols, and combinatorial sperm-whale communication research — 
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 22. Guideline-Aware Multi-Branch Multi-Agent Retrieval for Similar Patient Cases
+
+- Topic: Source-locked citation and hallucination verification
+- Authors: Wangxi Zhao, Yangxiao Luo, Huan Sun, Jinyu Xiao, et al.
+- Published: 2026-12-18
+- Venue/type: Research Square / preprint
+- DOI: https://doi.org/10.21203/rs.3.rs-11916879/v1
+- URL: https://doi.org/10.21203/rs.3.rs-11916879/v1
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Similar-patient retrieval is central to clinical decision support, yet retrieving clinically comparable cases from heterogeneous records remains difficult when presentations are ambiguous, incomplete, or compatible with multiple differential diagnoses. Large language model (LLM) agents can iteratively reformulate queries, but existing iterative retrieval frameworks rely almost exclusively on case-level feedback. Authoritative clinical guidelines therefore remain outside the query-rewriting loop, allowing noisy early results to drive medically unsupported reformulations and iteration drift. Here we show that embedding guideline knowledge as an in-loop validation signal enables more robust multi-branch retrieval. Our framework couples a GraphRAG module that refreshes WHO/NICE guideline evidence at every iteration with a multi-branch Planner, a guideline-aware Monitor that validates rewritten queries and controls branch continuation, and hybrid sparse–dense retrieval with reciprocal rank fusion. Across PMC-Patients, TREC-COVID, and Local-Hard—a clinician-curated hard-case seed set designed as a proxy for personalized case libraries—the full system consistently outperforms lexical, dense, hybrid, multi-query, and iterative-agent baselines, with gains of 1.8–4.0 percentage points in Recall@10 over the strongest multi-query baseline. Ablation isolates the contributions of real-time g
+
+Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
+
+### 23. Institutions of human organisation and groups of language-model agents
+
+- Topic: Mixture-of-experts router observability
+- Authors: Zhaolun Li
+- Published: 2026-12-18
+- Venue/type: Zenodo (CERN European Organization for Nuclear Research) / preprint
+- DOI: https://doi.org/10.5281/zenodo.25397649
+- URL: https://doi.org/10.5281/zenodo.25397649
+- Opportunity score: 2
+- Matched tags: agent
+- Why flagged: Matches Praxis topic terms and opportunity language.
+
+Abstract excerpt:
+
+> Work that is divided among members and checked by other members places conditions on each of them, and the conditions come from the division and the checking, not from the kind of member. A member has limited attention, is observed only in part and acts differently when observed, reviews its own work poorly, makes errors correlated with those of others, and is shaped by its position and by the terms in which its work is described to it. People have long worked under these conditions and have built institutions on them. This theoretical paper proposes that agents built on language models now work under the same conditions, and that the reason for an institution resting on these conditions alone therefore carries over to a group that includes agents. On the models this paper names, published measurements show limited effective attention, behaviour that changes under observation, poor review of a model's own work and shared error; shaping by position corresponds at the level of context and archive only. A form carries over only if its condition has been shown for agents, it acts on the structure of the situation, and it works without stakes, trust, socialisation or accountability in the member. What carries over is the reason for a form; its effect among agents has to be measured, and for most forms has not been. This paper's aim, which lies beyond what it shows, is that an agent 
 
 Praxis next step: review the paper, inspect future-work/limitations sections, and decide whether it should become a new PX candidate or update an existing experiment lane.
 
